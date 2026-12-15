@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>All 46 non-checker DeepSeek Harness plugins | PerryLink DSH Plugin Family</title>
-<meta name="description" content="The 46 general-purpose plugins in the PerryLink DeepSeek Harness family, grouped by category — Agents &amp; orchestration (3), Development &amp; quality (7), Integrations (7), Interface (3), Knowledge &amp; research (5), Memory (1), Models &amp; routing (3), Sessions (4), Tools (10), Workflow &amp; approvals (3). Version, licence, runtime and install command for each.">
+<title>All 55 non-checker DeepSeek Harness plugins | PerryLink DSH Plugin Family</title>
+<meta name="description" content="The 55 non-checker plugins in the PerryLink DeepSeek Harness family: 46 general-purpose plugins grouped by category — Agents &amp; orchestration (3), Development &amp; quality (7), Integrations (7), Interface (3), Knowledge &amp; research (5), Memory (1), Models &amp; routing (3), Sessions (4), Tools (10), Workflow &amp; approvals (3) — plus 9 newer compliance tools. Version, licence, runtime and install command for each.">
 <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large">
 <link rel="canonical" href="https://perrylink.github.io/plugins/">
 <link rel="alternate" hreflang="en" href="https://perrylink.github.io/plugins/">
@@ -66,7 +66,7 @@ footer.site p{margin:.4rem 0}
   "@graph": [
     {
       "@type": "ItemList",
-      "numberOfItems": 46,
+      "numberOfItems": 55,
       "itemListElement": [
         {
           "@type": "ListItem",
@@ -389,6 +389,69 @@ footer.site p{margin:.4rem 0}
           "name": "Translate",
           "url": "https://perrylink.github.io/plugins/dsh-translate/",
           "description": "Translate text and files inside DeepSeek Harness with quality checks; also fixes broken JSON output from models."
+        },
+        {
+          "@type": "ListItem",
+          "position": 47,
+          "name": "Bid Health Check",
+          "url": "https://perrylink.github.io/plugins/dsh-bid-health-check/",
+          "description": "Locate, requirement by requirement, where a bid appears to answer a tender pack, and where it does not; weak matches and non-located items are reported without judging substantive compliance."
+        },
+        {
+          "@type": "ListItem",
+          "position": 48,
+          "name": "Canteen Retention Check",
+          "url": "https://perrylink.github.io/plugins/dsh-canteen-retention-check/",
+          "description": "Canteen food-retention ledger: the four required record elements, the 125 g minimum, the 48-hour cold-storage window and template placeholders left in a cell."
+        },
+        {
+          "@type": "ListItem",
+          "position": 49,
+          "name": "Construction Document Check",
+          "url": "https://perrylink.github.io/plugins/dsh-construction-doc-check/",
+          "description": "Project document archive: missing required document types, stale revisions and empty files, read from names rather than contents."
+        },
+        {
+          "@type": "ListItem",
+          "position": 50,
+          "name": "Excel Reconcile",
+          "url": "https://perrylink.github.io/plugins/dsh-excel-reconcile/",
+          "description": "Join two spreadsheets on a declared key and compare declared fields within declared tolerances; it reconciles and reports differences rather than adjudicating them."
+        },
+        {
+          "@type": "ListItem",
+          "position": 51,
+          "name": "Invoice Ledger",
+          "url": "https://perrylink.github.io/plugins/dsh-invoice-ledger/",
+          "description": "Invoice ledger: duplicates keyed on code + number, arithmetic, payer mismatch, date anomalies and template placeholders left in a cell."
+        },
+        {
+          "@type": "ListItem",
+          "position": 52,
+          "name": "Payroll Audit",
+          "url": "https://perrylink.github.io/plugins/dsh-payroll-audit/",
+          "description": "Payroll against published social-insurance, housing-fund and individual-income-tax parameters, with four-valued outcomes and parameters that carry their own review date."
+        },
+        {
+          "@type": "ListItem",
+          "position": 53,
+          "name": "Safety Ledger Check",
+          "url": "https://perrylink.github.io/plugins/dsh-safety-ledger-check/",
+          "description": "Site safety-qualification ledger: training hours, the four record elements, and special-operation certificate validity against the dates the person worked."
+        },
+        {
+          "@type": "ListItem",
+          "position": 54,
+          "name": "Table Ingest",
+          "url": "https://perrylink.github.io/plugins/dsh-table-ingest/",
+          "description": "Convert .docx/.xlsx/.xlsm/.csv/.tsv tables into the table JSON the rule checkers consume, and say when it could not rather than guessing."
+        },
+        {
+          "@type": "ListItem",
+          "position": 55,
+          "name": "Tender Requirements",
+          "url": "https://perrylink.github.io/plugins/dsh-tender-requirements/",
+          "description": "Extract deadlines, deposit, validity, ceiling, bid composition and copy counts from a tender document; items that were not found are printed too, rather than silently omitted."
         }
       ]
     },
@@ -424,11 +487,11 @@ footer.site p{margin:.4rem 0}
   <div class="wrap">
 <nav class="crumbs" aria-label="面包屑"><a href="../">Home</a> &rsaquo; <span aria-current="page">Plugins</span></nav>
 <h1>Plugins</h1>
-<p class="lede">46 general-purpose plugins for DeepSeek Harness, grouped into 10 categories.</p>
-<p>These are the non-checker half of the family. They add capabilities to DeepSeek Harness itself — tools, model routing, session handling, integrations, memory, observability. Every one is published to npm, and every one is Apache-2.0 or MIT.</p>
-<p>The other half of the family is a set of 53 compliance checkers. Those are Chinese-canonical and live under a separate index: <a href="../zh/checkers/">核查插件总览</a> (Chinese). They are grouped by profession rather than by capability, and each one checks a specific kind of document against the regulations or standards it cites.</p>
+<p class="lede">55 non-checker plugins for DeepSeek Harness: 46 general-purpose plugins grouped into 10 categories, plus 9 newer compliance tools.</p>
+<p>These are the non-checker half of the family: 46 general-purpose plugins that add capabilities to DeepSeek Harness itself — tools, model routing, session handling, integrations, memory, observability — plus 9 newer compliance tools. Every one is published to npm, and every one is Apache-2.0 or MIT.</p>
+<p>The other half of the family is a set of 53 core compliance checkers. Those are Chinese-canonical and live under a separate index: <a href="../zh/checkers/">核查插件总览</a> (Chinese). They are grouped by profession rather than by capability, and each one checks a specific kind of document against the regulations or standards it cites. The 9 newer compliance tools are listed below with the non-checker entries because they are not part of that core 53.</p>
 <div class="note">
-<p>Two entries in the catalog are listed twice — see the naming-caution note on the <a href="../plugins/dsh-github/">GitHub</a> and <a href="../plugins/dsh-ticktick/">TickTick</a> pages. Both bare npm names belong to unrelated third-party packages on the registry, so only the scoped names are installable. This page therefore lists 46 plugins, not 48.</p>
+<p>Some npm names are scoped on the registry to avoid colliding with unrelated packages (GitHub and TickTick use <code>@perrylink/*</code> names; see their pages). Only the npm names shown are installable.</p>
 </div>
 
 <h2 id="agent">Agents &amp; orchestration (3)</h2>
@@ -711,6 +774,56 @@ footer.site p{margin:.4rem 0}
 </div>
 </div>
 
+<h2 id="compliance-tools">Newer compliance tools (9)</h2>
+<p>9 newer compliance tools in the catalog; they belong to the compliance collection but are not part of the 53 core checkers.</p>
+<div class="grid">
+<div class="card">
+<h3><a href="../plugins/dsh-bid-health-check/">Bid Health Check</a></h3>
+<p>Locate, requirement by requirement, where a bid appears to answer a tender pack, and where it does not; weak matches and non-located items are reported without judging substantive compliance.</p>
+<p><span class="tag">dsh-bid-health-check</span><span class="tag">v0.1.6</span><span class="tag">Apache-2.0</span></p>
+</div>
+<div class="card">
+<h3><a href="../plugins/dsh-canteen-retention-check/">Canteen Retention Check</a></h3>
+<p>Canteen food-retention ledger: the four required record elements, the 125 g minimum, the 48-hour cold-storage window and template placeholders left in a cell.</p>
+<p><span class="tag">dsh-canteen-retention-check</span><span class="tag">v0.2.5</span><span class="tag">Apache-2.0</span></p>
+</div>
+<div class="card">
+<h3><a href="../plugins/dsh-construction-doc-check/">Construction Document Check</a></h3>
+<p>Project document archive: missing required document types, stale revisions and empty files, read from names rather than contents.</p>
+<p><span class="tag">dsh-construction-doc-check</span><span class="tag">v0.1.6</span><span class="tag">Apache-2.0</span></p>
+</div>
+<div class="card">
+<h3><a href="../plugins/dsh-excel-reconcile/">Excel Reconcile</a></h3>
+<p>Join two spreadsheets on a declared key and compare declared fields within declared tolerances; it reconciles and reports differences rather than adjudicating them.</p>
+<p><span class="tag">dsh-excel-reconcile</span><span class="tag">v0.1.7</span><span class="tag">Apache-2.0</span></p>
+</div>
+<div class="card">
+<h3><a href="../plugins/dsh-invoice-ledger/">Invoice Ledger</a></h3>
+<p>Invoice ledger: duplicates keyed on code + number, arithmetic, payer mismatch, date anomalies and template placeholders left in a cell.</p>
+<p><span class="tag">dsh-invoice-ledger</span><span class="tag">v0.1.8</span><span class="tag">Apache-2.0</span></p>
+</div>
+<div class="card">
+<h3><a href="../plugins/dsh-payroll-audit/">Payroll Audit</a></h3>
+<p>Payroll against published social-insurance, housing-fund and individual-income-tax parameters, with four-valued outcomes and parameters that carry their own review date.</p>
+<p><span class="tag">dsh-payroll-audit</span><span class="tag">v0.1.6</span><span class="tag">Apache-2.0</span></p>
+</div>
+<div class="card">
+<h3><a href="../plugins/dsh-safety-ledger-check/">Safety Ledger Check</a></h3>
+<p>Site safety-qualification ledger: training hours, the four record elements, and special-operation certificate validity against the dates the person worked.</p>
+<p><span class="tag">dsh-safety-ledger-check</span><span class="tag">v0.1.5</span><span class="tag">Apache-2.0</span></p>
+</div>
+<div class="card">
+<h3><a href="../plugins/dsh-table-ingest/">Table Ingest</a></h3>
+<p>Convert .docx/.xlsx/.xlsm/.csv/.tsv tables into the table JSON the rule checkers consume, and say when it could not rather than guessing.</p>
+<p><span class="tag">dsh-table-ingest</span><span class="tag">v0.2.6</span><span class="tag">Apache-2.0</span></p>
+</div>
+<div class="card">
+<h3><a href="../plugins/dsh-tender-requirements/">Tender Requirements</a></h3>
+<p>Extract deadlines, deposit, validity, ceiling, bid composition and copy counts from a tender document; items that were not found are printed too, rather than silently omitted.</p>
+<p><span class="tag">dsh-tender-requirements</span><span class="tag">v0.2.7</span><span class="tag">Apache-2.0</span></p>
+</div>
+</div>
+
 <h2 id="all">All plugins, alphabetically</h2>
 <table>
 <thead><tr><th>Plugin</th><th>npm package</th><th>Version</th><th>Licence</th><th>Group</th></tr></thead>
@@ -718,21 +831,26 @@ footer.site p{margin:.4rem 0}
 <tr><td><a href="../plugins/dsh-auto-review/">Auto Review</a></td><td><code>dsh-auto-review</code></td><td>0.15.13</td><td>Apache-2.0</td><td>Workflow &amp; approvals</td></tr>
 <tr><td><a href="../plugins/dsh-autotier/">Autotier</a></td><td><code>dsh-autotier</code></td><td>0.2.31</td><td>Apache-2.0</td><td>Models &amp; routing</td></tr>
 <tr><td><a href="../plugins/dsh-background-agents/">Background Agents</a></td><td><code>dsh-background-agents</code></td><td>0.10.3</td><td>Apache-2.0</td><td>Agents &amp; orchestration</td></tr>
+<tr><td><a href="../plugins/dsh-bid-health-check/">Bid Health Check</a></td><td><code>dsh-bid-health-check</code></td><td>0.1.6</td><td>Apache-2.0</td><td>Newer compliance tools</td></tr>
 <tr><td><a href="../plugins/dsh-budget/">Budget</a></td><td><code>dsh-budget</code></td><td>0.4.34</td><td>Apache-2.0</td><td>Tools</td></tr>
+<tr><td><a href="../plugins/dsh-canteen-retention-check/">Canteen Retention Check</a></td><td><code>dsh-canteen-retention-check</code></td><td>0.2.5</td><td>Apache-2.0</td><td>Newer compliance tools</td></tr>
 <tr><td><a href="../plugins/dsh-cert-mcp/">Certification MCP</a></td><td><code>dsh-cert-mcp</code></td><td>0.2.22</td><td>Apache-2.0</td><td>Integrations</td></tr>
 <tr><td><a href="../plugins/dsh-checkpoint-rewind/">Checkpoint Rewind</a></td><td><code>dsh-checkpoint-rewind</code></td><td>0.6.45</td><td>Apache-2.0</td><td>Sessions</td></tr>
 <tr><td><a href="../plugins/dsh-claude-move/">Claude Move</a></td><td><code>dsh-claude-move</code></td><td>0.4.27</td><td>Apache-2.0</td><td>Integrations</td></tr>
 <tr><td><a href="../plugins/dsh-click/">Click</a></td><td><code>dsh-click</code></td><td>0.3.40</td><td>Apache-2.0</td><td>Tools</td></tr>
 <tr><td><a href="../plugins/dsh-community-bench/">Community Bench</a></td><td><code>dsh-community-bench</code></td><td>0.2.6</td><td>Apache-2.0</td><td>Interface</td></tr>
 <tr><td><a href="../plugins/dsh-composer-history/">Composer History</a></td><td><code>dsh-composer-history</code></td><td>0.8.29</td><td>Apache-2.0</td><td>Sessions</td></tr>
+<tr><td><a href="../plugins/dsh-construction-doc-check/">Construction Document Check</a></td><td><code>dsh-construction-doc-check</code></td><td>0.1.6</td><td>Apache-2.0</td><td>Newer compliance tools</td></tr>
 <tr><td><a href="../plugins/dsh-data-quality/">Data Quality</a></td><td><code>dsh-data-quality</code></td><td>0.3.36</td><td>Apache-2.0</td><td>Tools</td></tr>
 <tr><td><a href="../plugins/dsh-defend/">Defend</a></td><td><code>dsh-defend</code></td><td>0.4.3</td><td>Apache-2.0</td><td>Development &amp; quality</td></tr>
 <tr><td><a href="../plugins/dsh-doublecheck/">DoubleCheck</a></td><td><code>dsh-doublecheck</code></td><td>0.9.44</td><td>Apache-2.0</td><td>Tools</td></tr>
 <tr><td><a href="../plugins/dsh-draw/">Draw</a></td><td><code>dsh-draw</code></td><td>0.2.35</td><td>Apache-2.0</td><td>Tools</td></tr>
+<tr><td><a href="../plugins/dsh-excel-reconcile/">Excel Reconcile</a></td><td><code>dsh-excel-reconcile</code></td><td>0.1.7</td><td>Apache-2.0</td><td>Newer compliance tools</td></tr>
 <tr><td><a href="../plugins/dsh-fast/">Fast</a></td><td><code>dsh-fast</code></td><td>0.2.40</td><td>Apache-2.0</td><td>Tools</td></tr>
 <tr><td><a href="../plugins/dsh-fund-research/">Fund Research</a></td><td><code>dsh-fund-research</code></td><td>0.5.13</td><td>Apache-2.0</td><td>Knowledge &amp; research</td></tr>
 <tr><td><a href="../plugins/dsh-github/">GitHub</a></td><td><code>@perrylink/dsh-github</code></td><td>0.7.37</td><td>Apache-2.0</td><td>Integrations</td></tr>
 <tr><td><a href="../plugins/dsh-industry-research/">Industry Research</a></td><td><code>dsh-industry-research</code></td><td>0.3.35</td><td>Apache-2.0</td><td>Knowledge &amp; research</td></tr>
+<tr><td><a href="../plugins/dsh-invoice-ledger/">Invoice Ledger</a></td><td><code>dsh-invoice-ledger</code></td><td>0.1.8</td><td>Apache-2.0</td><td>Newer compliance tools</td></tr>
 <tr><td><a href="../plugins/dsh-laya/">Laya</a></td><td><code>dsh-laya</code></td><td>0.1.19</td><td>Apache-2.0</td><td>Models &amp; routing</td></tr>
 <tr><td><a href="../plugins/dsh-library/">Library</a></td><td><code>dsh-library</code></td><td>0.4.7</td><td>Apache-2.0</td><td>Knowledge &amp; research</td></tr>
 <tr><td><a href="../plugins/dsh-local-ai/">Local AI</a></td><td><code>dsh-local-ai</code></td><td>0.2.41</td><td>Apache-2.0</td><td>Models &amp; routing</td></tr>
@@ -742,6 +860,7 @@ footer.site p{margin:.4rem 0}
 <tr><td><a href="../plugins/dsh-memento/">Memento</a></td><td><code>dsh-memento</code></td><td>0.5.42</td><td>Apache-2.0</td><td>Memory</td></tr>
 <tr><td><a href="../plugins/dsh-observe/">Observe</a></td><td><code>dsh-observe</code></td><td>0.2.38</td><td>Apache-2.0</td><td>Development &amp; quality</td></tr>
 <tr><td><a href="../plugins/dsh-output-styles/">Output Styles</a></td><td><code>dsh-output-styles</code></td><td>0.8.12</td><td>Apache-2.0</td><td>Interface</td></tr>
+<tr><td><a href="../plugins/dsh-payroll-audit/">Payroll Audit</a></td><td><code>dsh-payroll-audit</code></td><td>0.1.6</td><td>Apache-2.0</td><td>Newer compliance tools</td></tr>
 <tr><td><a href="../plugins/dsh-permission-rules/">Permission Rules</a></td><td><code>dsh-permission-rules</code></td><td>0.8.17</td><td>Apache-2.0</td><td>Workflow &amp; approvals</td></tr>
 <tr><td><a href="../plugins/dsh-personal-directive/">Personal Directive</a></td><td><code>dsh-personal-directive</code></td><td>0.2.14</td><td>Apache-2.0</td><td>Workflow &amp; approvals</td></tr>
 <tr><td><a href="../plugins/dsh-phocinae/">Phocinae</a></td><td><code>dsh-phocinae</code></td><td>0.2.7</td><td>Apache-2.0</td><td>Integrations</td></tr>
@@ -752,12 +871,15 @@ footer.site p{margin:.4rem 0}
 <tr><td><a href="../plugins/dsh-plugin-upgrade/">Plugin Upgrade</a></td><td><code>dsh-plugin-upgrade</code></td><td>2.2.4</td><td>Apache-2.0</td><td>Development &amp; quality</td></tr>
 <tr><td><a href="../plugins/dsh-reach/">Reach</a></td><td><code>dsh-reach</code></td><td>0.1.34</td><td>Apache-2.0</td><td>Integrations</td></tr>
 <tr><td><a href="../plugins/dsh-research-report/">Research Report</a></td><td><code>dsh-research-report</code></td><td>0.4.13</td><td>Apache-2.0</td><td>Knowledge &amp; research</td></tr>
+<tr><td><a href="../plugins/dsh-safety-ledger-check/">Safety Ledger Check</a></td><td><code>dsh-safety-ledger-check</code></td><td>0.1.5</td><td>Apache-2.0</td><td>Newer compliance tools</td></tr>
 <tr><td><a href="../plugins/dsh-score/">Score</a></td><td><code>dsh-score</code></td><td>0.2.38</td><td>Apache-2.0</td><td>Development &amp; quality</td></tr>
 <tr><td><a href="../plugins/dsh-session-pin/">Session Pin</a></td><td><code>dsh-session-pin</code></td><td>0.7.22</td><td>Apache-2.0</td><td>Sessions</td></tr>
 <tr><td><a href="../plugins/dsh-session-sync/">Session Sync</a></td><td><code>dsh-session-sync</code></td><td>0.3.18</td><td>Apache-2.0</td><td>Sessions</td></tr>
 <tr><td><a href="../plugins/dsh-skill-pack-security/">Skill Pack Security Provider</a></td><td><code>@perrylink/dsh-skill-pack-security-provider</code></td><td>2.2.30</td><td>Apache-2.0</td><td>Agents &amp; orchestration</td></tr>
+<tr><td><a href="../plugins/dsh-table-ingest/">Table Ingest</a></td><td><code>dsh-table-ingest</code></td><td>0.2.6</td><td>Apache-2.0</td><td>Newer compliance tools</td></tr>
 <tr><td><a href="../plugins/dsh-talk/">Talk</a></td><td><code>dsh-talk</code></td><td>0.3.40</td><td>Apache-2.0</td><td>Tools</td></tr>
 <tr><td><a href="../plugins/dsh-team-rooms/">Team Rooms</a></td><td><code>dsh-team-rooms</code></td><td>1.0.9</td><td>Apache-2.0</td><td>Agents &amp; orchestration</td></tr>
+<tr><td><a href="../plugins/dsh-tender-requirements/">Tender Requirements</a></td><td><code>dsh-tender-requirements</code></td><td>0.2.7</td><td>Apache-2.0</td><td>Newer compliance tools</td></tr>
 <tr><td><a href="../plugins/dsh-test-drive/">Test Drive</a></td><td><code>dsh-test-drive</code></td><td>0.3.37</td><td>Apache-2.0</td><td>Development &amp; quality</td></tr>
 <tr><td><a href="../plugins/dsh-ticktick/">TickTick</a></td><td><code>@perrylink/dsh-ticktick</code></td><td>0.1.30</td><td>Apache-2.0</td><td>Integrations</td></tr>
 <tr><td><a href="../plugins/dsh-translate/">Translate</a></td><td><code>dsh-translate</code></td><td>0.3.17</td><td>Apache-2.0</td><td>Tools</td></tr>
