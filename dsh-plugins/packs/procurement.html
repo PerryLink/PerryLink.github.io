@@ -57,6 +57,7 @@ footer{max-width:1040px;margin:0 auto;padding:0 24px 48px;color:var(--muted);fon
     <span class="badge">3 段输出 / 3 步操作</span>
     <span class="badge">2026-11-02 · CNY</span>
   </div>
+  <p class="warn">本页的场景包源码位于内部工作区 <code>04-build/dsh-procurement-pack</code>，目前没有公开的 GitHub 仓库；下方 <code>04-build/...</code> 路径与命令仅用于说明场景结构，公开站点无法直接克隆或运行。可直接使用的三个插件是 <a href="https://github.com/PerryLink/dsh-rfq-compare">dsh-rfq-compare</a>、<a href="https://github.com/PerryLink/dsh-pim-lint">dsh-pim-lint</a> 与 <a href="https://github.com/PerryLink/dsh-ap-three-way">dsh-ap-three-way</a>。</p>
 </header>
 <main>
 
@@ -92,12 +93,12 @@ footer{max-width:1040px;margin:0 auto;padding:0 24px 48px;color:var(--muted);fon
 <section>
   <h2>为什么第 1 步不是“招标要求提取”</h2>
   <p>任务约定优先串 <code>dsh-tender-requirements</code> 或 <code>dsh-bid-qual-check</code>，但本工作区里 <code>dsh-tender-requirements</code> 位于 <code>_scratch/20261026-market/</code>：<code>lib/index.mjs</code> 是打包后的插件，只导出 <code>apply</code>（没有 <code>createTools</code>），入参是 <code>.docx</code>，并且要从它自己的 scratch <code>node_modules</code> 解析依赖；<code>dsh-bid-qual-check</code> 在 <code>04-build/</code> 下也没有可 import 的包。</p>
-  <p>因此按约定使用 <b>dsh-rfq-compare + dsh-pim-lint + dsh-ap-three-way</b> 回退组合，仍然覆盖采购主链路：<b>比价 → 主数据 → 三单</b>。若以后 <code>dsh-tender-requirements</code> 在 <code>04-build/</code> 下暴露稳定的 <code>createTools</code>/纯函数 API，只需替换第 1 步。详见 <a href="https://github.com/PerryLink/dsh-procurement-pack#为什么第-1-步不是招标要求提取">README-zh</a>。</p>
+  <p>因此按约定使用 <b>dsh-rfq-compare + dsh-pim-lint + dsh-ap-three-way</b> 回退组合，仍然覆盖采购主链路：<b>比价 → 主数据 → 三单</b>。若以后 <code>dsh-tender-requirements</code> 在 <code>04-build/</code> 下暴露稳定的 <code>createTools</code>/纯函数 API，只需替换第 1 步。详见 <a href="https://github.com/PerryLink/dsh-rfq-compare">dsh-rfq-compare</a>、<a href="https://github.com/PerryLink/dsh-pim-lint">dsh-pim-lint</a>、<a href="https://github.com/PerryLink/dsh-ap-three-way">dsh-ap-three-way</a> 的仓库说明。</p>
 </section>
 
 <section>
   <h2>你需要准备什么</h2>
-  <p>把文件放进仓库 <code>04-build/dsh-procurement-pack/scenario/data/</code> 对应目录，保持表头不变。</p>
+  <p>把文件放进内部场景包 <code>04-build/dsh-procurement-pack/scenario/data/</code> 对应目录，保持表头不变。</p>
   <table>
     <thead><tr><th>文件</th><th>放在哪里</th><th>最少需要的列 / 字段</th></tr></thead>
     <tbody>
@@ -190,7 +191,7 @@ $ node scenario/run-scenario.mjs</pre>
     <a class="plugin" href="../packages/dsh-pim-lint.html"><b>商品目录查错</b><span>dsh-pim-lint</span><span>必填字段 · 重复 SKU · GTIN 校验</span></a>
     <a class="plugin" href="../packages/dsh-ap-three-way.html"><b>发票三单匹配</b><span>dsh-ap-three-way</span><span>采购三单与 1% 容差 · 例外清单</span></a>
   </div>
-  <p>仓库内完整中文说明：<code>04-build/dsh-procurement-pack/README-zh.md</code>；英文简版：<code>README.md</code>。运行与测试命令：</p>
+  <p>完整说明在内部场景包 <code>04-build/dsh-procurement-pack/README-zh.md</code>（未公开）；英文简版：<code>README.md</code>。以下命令仅适用于该内部工作区：</p>
   <pre>$ node scenario/run-scenario.mjs
 $ node --test test/*.test.mjs
 $ node scenario/run-scenario.mjs --write-expected   # 有意改动输出后重建金标</pre>
