@@ -281,12 +281,27 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://perrylink.github.io/plugins/dsh-bid-health-check/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://perrylink.github.io/plugins/dsh-budget/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://perrylink.github.io/plugins/dsh-canteen-retention-check/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://perrylink.github.io/plugins/dsh-cert-mcp/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://perrylink.github.io/plugins/dsh-checkers/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -316,6 +331,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://perrylink.github.io/plugins/dsh-construction-doc-check/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://perrylink.github.io/plugins/dsh-data-quality/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -336,6 +356,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://perrylink.github.io/plugins/dsh-excel-reconcile/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://perrylink.github.io/plugins/dsh-fast/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -352,6 +377,11 @@
   </url>
   <url>
     <loc>https://perrylink.github.io/plugins/dsh-industry-research/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://perrylink.github.io/plugins/dsh-invoice-ledger/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -397,6 +427,11 @@
   </url>
   <url>
     <loc>https://perrylink.github.io/plugins/dsh-output-styles/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://perrylink.github.io/plugins/dsh-payroll-audit/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -451,6 +486,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://perrylink.github.io/plugins/dsh-safety-ledger-check/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://perrylink.github.io/plugins/dsh-score/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -471,12 +511,22 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://perrylink.github.io/plugins/dsh-table-ingest/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://perrylink.github.io/plugins/dsh-talk/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://perrylink.github.io/plugins/dsh-team-rooms/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://perrylink.github.io/plugins/dsh-tender-requirements/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -569,6 +619,21 @@
     <loc>https://perrylink.github.io/zh/checkers/governance/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://perrylink.github.io/zh/articles/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://perrylink.github.io/zh/articles/hazchem-register-selfcheck/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://perrylink.github.io/zh/articles/medical-record-selfcheck/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
   </url>
   <url>
     <loc>https://perrylink.github.io/dsh-plugins/family.html</loc>

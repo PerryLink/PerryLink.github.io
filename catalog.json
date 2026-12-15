@@ -3,10 +3,10 @@
     "note": "Deterministic snapshot. No timestamp is recorded so repeated builds are byte-identical.",
     "site": "https://perrylink.github.io/",
     "counts": {
-      "catalogEntries": 99,
+      "catalogEntries": 108,
       "checkers": 53,
-      "pluginEntries": 46,
-      "plugins": 46,
+      "pluginEntries": 55,
+      "plugins": 55,
       "duplicateRepositoryEntries": 0,
       "rules": 408,
       "rulesWithUnobtainedClause": 148
@@ -166,7 +166,7 @@
       "url": "https://perrylink.github.io/checkers/dsh-aqua-input-check/",
       "repo": "https://github.com/PerryLink/dsh-aqua-input-check",
       "npm": "dsh-aqua-input-check",
-      "version": "0.2.11",
+      "version": "0.2.17",
       "license": "Apache-2.0",
       "engines": {
         "node": "^22.19.0 || >=24.0.0",
@@ -265,7 +265,7 @@
       "url": "https://perrylink.github.io/checkers/dsh-archive-check/",
       "repo": "https://github.com/PerryLink/dsh-archive-check",
       "npm": "dsh-archive-check",
-      "version": "0.2.9",
+      "version": "0.2.14",
       "license": "Apache-2.0",
       "engines": {
         "node": "^22.19.0 || >=24.0.0",
@@ -372,7 +372,7 @@
       "url": "https://perrylink.github.io/checkers/dsh-bid-ca-precheck/",
       "repo": "https://github.com/PerryLink/dsh-bid-ca-precheck",
       "npm": "dsh-bid-ca-precheck",
-      "version": "0.2.11",
+      "version": "0.2.16",
       "license": "Apache-2.0",
       "engines": {
         "node": "^22.19.0 || >=24.0.0",
@@ -466,7 +466,7 @@
       "url": "https://perrylink.github.io/checkers/dsh-bid-qual-check/",
       "repo": "https://github.com/PerryLink/dsh-bid-qual-check",
       "npm": "dsh-bid-qual-check",
-      "version": "0.2.10",
+      "version": "0.2.15",
       "license": "Apache-2.0",
       "engines": {
         "node": "^22.19.0 || >=24.0.0",
@@ -574,7 +574,7 @@
       "url": "https://perrylink.github.io/checkers/dsh-contract-stance/",
       "repo": "https://github.com/PerryLink/dsh-contract-stance",
       "npm": "dsh-contract-stance",
-      "version": "0.2.9",
+      "version": "0.2.14",
       "license": "Apache-2.0",
       "engines": {
         "node": "^22.19.0 || >=24.0.0",
@@ -666,7 +666,7 @@
       "url": "https://perrylink.github.io/checkers/dsh-customs-doc-check/",
       "repo": "https://github.com/PerryLink/dsh-customs-doc-check",
       "npm": "dsh-customs-doc-check",
-      "version": "0.2.8",
+      "version": "0.2.13",
       "license": "Apache-2.0",
       "engines": {
         "node": "^22.19.0 || >=24.0.0",
@@ -760,7 +760,7 @@
       "url": "https://perrylink.github.io/checkers/dsh-demurrage-ledger/",
       "repo": "https://github.com/PerryLink/dsh-demurrage-ledger",
       "npm": "dsh-demurrage-ledger",
-      "version": "0.2.9",
+      "version": "0.2.14",
       "license": "Apache-2.0",
       "engines": {
         "node": "^22.19.0 || >=24.0.0",
@@ -859,7 +859,7 @@
       "url": "https://perrylink.github.io/checkers/dsh-drill-script-check/",
       "repo": "https://github.com/PerryLink/dsh-drill-script-check",
       "npm": "dsh-drill-script-check",
-      "version": "0.2.8",
+      "version": "0.2.13",
       "license": "Apache-2.0",
       "engines": {
         "node": "^22.19.0 || >=24.0.0",
@@ -964,7 +964,7 @@
       "url": "https://perrylink.github.io/checkers/dsh-eia-guide-check/",
       "repo": "https://github.com/PerryLink/dsh-eia-guide-check",
       "npm": "dsh-eia-guide-check",
-      "version": "0.2.9",
+      "version": "0.2.14",
       "license": "Apache-2.0",
       "engines": {
         "node": "^22.19.0 || >=24.0.0",
@@ -1067,7 +1067,7 @@
       "url": "https://perrylink.github.io/checkers/dsh-emergency-plan/",
       "repo": "https://github.com/PerryLink/dsh-emergency-plan",
       "npm": "dsh-emergency-plan",
-      "version": "0.2.8",
+      "version": "0.2.13",
       "license": "Apache-2.0",
       "engines": {
         "node": "^22.19.0 || >=24.0.0",
@@ -1183,7 +1183,7 @@
       "url": "https://perrylink.github.io/checkers/dsh-essay-rubric-check/",
       "repo": "https://github.com/PerryLink/dsh-essay-rubric-check",
       "npm": "dsh-essay-rubric-check",
-      "version": "0.2.8",
+      "version": "0.2.13",
       "license": "Apache-2.0",
       "engines": {
         "node": "^22.19.0 || >=24.0.0",
@@ -1267,7 +1267,7 @@
       "url": "https://perrylink.github.io/checkers/dsh-evidence-check/",
       "repo": "https://github.com/PerryLink/dsh-evidence-check",
       "npm": "dsh-evidence-check",
-      "version": "0.2.11",
+      "version": "0.2.16",
       "license": "Apache-2.0",
       "engines": {
         "node": "^22.19.0 || >=24.0.0",
@@ -1363,7 +1363,7 @@
       "url": "https://perrylink.github.io/checkers/dsh-export-ctl-check/",
       "repo": "https://github.com/PerryLink/dsh-export-ctl-check",
       "npm": "dsh-export-ctl-check",
-      "version": "0.2.11",
+      "version": "0.2.16",
       "license": "Apache-2.0",
       "engines": {
         "node": "^22.19.0 || >=24.0.0",
@@ -1466,7 +1466,7 @@
       "url": "https://perrylink.github.io/checkers/dsh-fmea-table-check/",
       "repo": "https://github.com/PerryLink/dsh-fmea-table-check",
       "npm": "dsh-fmea-table-check",
-      "version": "0.2.8",
+      "version": "0.2.13",
       "license": "Apache-2.0",
       "engines": {
         "node": "^22.19.0 || >=24.0.0",
@@ -1566,7 +1566,7 @@
       "url": "https://perrylink.github.io/checkers/dsh-forecast-penalty/",
       "repo": "https://github.com/PerryLink/dsh-forecast-penalty",
       "npm": "dsh-forecast-penalty",
-      "version": "0.2.8",
+      "version": "0.2.13",
       "license": "Apache-2.0",
       "engines": {
         "node": "^22.19.0 || >=24.0.0",
@@ -1668,7 +1668,7 @@
       "url": "https://perrylink.github.io/checkers/dsh-gongwen-flow-check/",
       "repo": "https://github.com/PerryLink/dsh-gongwen-flow-check",
       "npm": "dsh-gongwen-flow-check",
-      "version": "0.2.9",
+      "version": "0.2.14",
       "license": "Apache-2.0",
       "engines": {
         "node": "^22.19.0 || >=24.0.0",
@@ -1755,7 +1755,7 @@
       "url": "https://perrylink.github.io/checkers/dsh-gongwen-word-check/",
       "repo": "https://github.com/PerryLink/dsh-gongwen-word-check",
       "npm": "dsh-gongwen-word-check",
-      "version": "0.2.10",
+      "version": "0.2.15",
       "license": "Apache-2.0",
       "engines": {
         "node": "^22.19.0 || >=24.0.0",
@@ -1852,7 +1852,7 @@
       "url": "https://perrylink.github.io/checkers/dsh-guard-plan-qc/",
       "repo": "https://github.com/PerryLink/dsh-guard-plan-qc",
       "npm": "dsh-guard-plan-qc",
-      "version": "0.2.8",
+      "version": "0.2.13",
       "license": "Apache-2.0",
       "engines": {
         "node": "^22.19.0 || >=24.0.0",
@@ -1936,7 +1936,7 @@
       "url": "https://perrylink.github.io/checkers/dsh-hazchem-check/",
       "repo": "https://github.com/PerryLink/dsh-hazchem-check",
       "npm": "dsh-hazchem-check",
-      "version": "0.2.11",
+      "version": "0.2.16",
       "license": "Apache-2.0",
       "engines": {
         "node": "^22.19.0 || >=24.0.0",
@@ -2041,7 +2041,7 @@
       "url": "https://perrylink.github.io/checkers/dsh-hazplan-check/",
       "repo": "https://github.com/PerryLink/dsh-hazplan-check",
       "npm": "dsh-hazplan-check",
-      "version": "0.2.10",
+      "version": "0.2.15",
       "license": "Apache-2.0",
       "engines": {
         "node": "^22.19.0 || >=24.0.0",
@@ -2139,7 +2139,7 @@
       "url": "https://perrylink.github.io/checkers/dsh-hidden-risk-map/",
       "repo": "https://github.com/PerryLink/dsh-hidden-risk-map",
       "npm": "dsh-hidden-risk-map",
-      "version": "0.2.8",
+      "version": "0.2.13",
       "license": "Apache-2.0",
       "engines": {
         "node": "^22.19.0 || >=24.0.0",
@@ -2210,7 +2210,7 @@
       "url": "https://perrylink.github.io/checkers/dsh-hs-classify/",
       "repo": "https://github.com/PerryLink/dsh-hs-classify",
       "npm": "dsh-hs-classify",
-      "version": "0.2.10",
+      "version": "0.2.15",
       "license": "Apache-2.0",
       "engines": {
         "node": "^22.19.0 || >=24.0.0",
@@ -2300,7 +2300,7 @@
       "url": "https://perrylink.github.io/checkers/dsh-icd-rule-check/",
       "repo": "https://github.com/PerryLink/dsh-icd-rule-check",
       "npm": "dsh-icd-rule-check",
-      "version": "0.2.10",
+      "version": "0.2.15",
       "license": "Apache-2.0",
       "engines": {
         "node": "^22.19.0 || >=24.0.0",
@@ -2449,7 +2449,7 @@
       "url": "https://perrylink.github.io/checkers/dsh-lawcite-adapter/",
       "repo": "https://github.com/PerryLink/dsh-lawcite-adapter",
       "npm": "dsh-lawcite-adapter",
-      "version": "0.2.10",
+      "version": "0.2.15",
       "license": "Apache-2.0",
       "engines": {
         "node": "^22.19.0 || >=24.0.0",
@@ -2555,7 +2555,7 @@
       "url": "https://perrylink.github.io/checkers/dsh-lc-doc-check/",
       "repo": "https://github.com/PerryLink/dsh-lc-doc-check",
       "npm": "dsh-lc-doc-check",
-      "version": "0.2.9",
+      "version": "0.2.14",
       "license": "Apache-2.0",
       "engines": {
         "node": "^22.19.0 || >=24.0.0",
@@ -2656,7 +2656,7 @@
       "url": "https://perrylink.github.io/checkers/dsh-learning-gap-check/",
       "repo": "https://github.com/PerryLink/dsh-learning-gap-check",
       "npm": "dsh-learning-gap-check",
-      "version": "0.2.8",
+      "version": "0.2.13",
       "license": "Apache-2.0",
       "engines": {
         "node": "^22.19.0 || >=24.0.0",
@@ -2754,7 +2754,7 @@
       "url": "https://perrylink.github.io/checkers/dsh-medrec-qc/",
       "repo": "https://github.com/PerryLink/dsh-medrec-qc",
       "npm": "dsh-medrec-qc",
-      "version": "0.2.11",
+      "version": "0.2.16",
       "license": "Apache-2.0",
       "engines": {
         "node": "^22.19.0 || >=24.0.0",
@@ -2924,7 +2924,7 @@
       "url": "https://perrylink.github.io/checkers/dsh-nsfc-form-check/",
       "repo": "https://github.com/PerryLink/dsh-nsfc-form-check",
       "npm": "dsh-nsfc-form-check",
-      "version": "0.2.10",
+      "version": "0.2.15",
       "license": "Apache-2.0",
       "engines": {
         "node": "^22.19.0 || >=24.0.0",
@@ -3088,7 +3088,7 @@
       "url": "https://perrylink.github.io/checkers/dsh-nurse-record-check/",
       "repo": "https://github.com/PerryLink/dsh-nurse-record-check",
       "npm": "dsh-nurse-record-check",
-      "version": "0.2.11",
+      "version": "0.2.16",
       "license": "Apache-2.0",
       "engines": {
         "node": "^22.19.0 || >=24.0.0",
@@ -3242,7 +3242,7 @@
       "url": "https://perrylink.github.io/checkers/dsh-origin-rvc-check/",
       "repo": "https://github.com/PerryLink/dsh-origin-rvc-check",
       "npm": "dsh-origin-rvc-check",
-      "version": "0.2.9",
+      "version": "0.2.14",
       "license": "Apache-2.0",
       "engines": {
         "node": "^22.19.0 || >=24.0.0",
@@ -3333,7 +3333,7 @@
       "url": "https://perrylink.github.io/checkers/dsh-ota-review-check/",
       "repo": "https://github.com/PerryLink/dsh-ota-review-check",
       "npm": "dsh-ota-review-check",
-      "version": "0.2.10",
+      "version": "0.2.15",
       "license": "Apache-2.0",
       "engines": {
         "node": "^22.19.0 || >=24.0.0",
@@ -3435,7 +3435,7 @@
       "url": "https://perrylink.github.io/checkers/dsh-paper-doc-adapter/",
       "repo": "https://github.com/PerryLink/dsh-paper-doc-adapter",
       "npm": "dsh-paper-doc-adapter",
-      "version": "0.2.8",
+      "version": "0.2.13",
       "license": "Apache-2.0",
       "engines": {
         "node": "^22.19.0 || >=24.0.0",
@@ -3541,7 +3541,7 @@
       "url": "https://perrylink.github.io/checkers/dsh-permit-report-check/",
       "repo": "https://github.com/PerryLink/dsh-permit-report-check",
       "npm": "dsh-permit-report-check",
-      "version": "0.2.10",
+      "version": "0.2.15",
       "license": "Apache-2.0",
       "engines": {
         "node": "^22.19.0 || >=24.0.0",
@@ -3641,7 +3641,7 @@
       "url": "https://perrylink.github.io/checkers/dsh-pipeline-check/",
       "repo": "https://github.com/PerryLink/dsh-pipeline-check",
       "npm": "dsh-pipeline-check",
-      "version": "0.2.8",
+      "version": "0.2.12",
       "license": "Apache-2.0",
       "engines": {
         "node": "^22.19.0 || >=24.0.0",
@@ -3750,7 +3750,7 @@
       "url": "https://perrylink.github.io/checkers/dsh-pleading-draft/",
       "repo": "https://github.com/PerryLink/dsh-pleading-draft",
       "npm": "dsh-pleading-draft",
-      "version": "0.2.10",
+      "version": "0.2.14",
       "license": "Apache-2.0",
       "engines": {
         "node": "^22.19.0 || >=24.0.0",
@@ -3844,7 +3844,7 @@
       "url": "https://perrylink.github.io/checkers/dsh-policy-brief-draft/",
       "repo": "https://github.com/PerryLink/dsh-policy-brief-draft",
       "npm": "dsh-policy-brief-draft",
-      "version": "0.2.10",
+      "version": "0.2.14",
       "license": "Apache-2.0",
       "engines": {
         "node": "^22.19.0 || >=24.0.0",
@@ -3946,7 +3946,7 @@
       "url": "https://perrylink.github.io/checkers/dsh-power-loss-split/",
       "repo": "https://github.com/PerryLink/dsh-power-loss-split",
       "npm": "dsh-power-loss-split",
-      "version": "0.2.9",
+      "version": "0.3.2",
       "license": "Apache-2.0",
       "engines": {
         "node": "^22.19.0 || >=24.0.0",
@@ -4027,7 +4027,7 @@
       "url": "https://perrylink.github.io/checkers/dsh-power-ticket-check/",
       "repo": "https://github.com/PerryLink/dsh-power-ticket-check",
       "npm": "dsh-power-ticket-check",
-      "version": "0.2.9",
+      "version": "0.2.13",
       "license": "Apache-2.0",
       "engines": {
         "node": "^22.19.0 || >=24.0.0",
@@ -4124,7 +4124,7 @@
       "url": "https://perrylink.github.io/checkers/dsh-ppap-check/",
       "repo": "https://github.com/PerryLink/dsh-ppap-check",
       "npm": "dsh-ppap-check",
-      "version": "0.2.8",
+      "version": "0.2.13",
       "license": "Apache-2.0",
       "engines": {
         "node": "^22.19.0 || >=24.0.0",
@@ -4216,7 +4216,7 @@
       "url": "https://perrylink.github.io/checkers/dsh-protest-deadline/",
       "repo": "https://github.com/PerryLink/dsh-protest-deadline",
       "npm": "dsh-protest-deadline",
-      "version": "0.2.10",
+      "version": "0.2.14",
       "license": "Apache-2.0",
       "engines": {
         "node": "^22.19.0 || >=24.0.0",
@@ -4312,7 +4312,7 @@
       "url": "https://perrylink.github.io/checkers/dsh-railway-window/",
       "repo": "https://github.com/PerryLink/dsh-railway-window",
       "npm": "dsh-railway-window",
-      "version": "0.2.8",
+      "version": "0.2.12",
       "license": "Apache-2.0",
       "engines": {
         "node": "^22.19.0 || >=24.0.0",
@@ -4410,7 +4410,7 @@
       "url": "https://perrylink.github.io/checkers/dsh-repair-order-qc/",
       "repo": "https://github.com/PerryLink/dsh-repair-order-qc",
       "npm": "dsh-repair-order-qc",
-      "version": "0.2.10",
+      "version": "0.2.14",
       "license": "Apache-2.0",
       "engines": {
         "node": "^22.19.0 || >=24.0.0",
@@ -4504,7 +4504,7 @@
       "url": "https://perrylink.github.io/checkers/dsh-review-reply-check/",
       "repo": "https://github.com/PerryLink/dsh-review-reply-check",
       "npm": "dsh-review-reply-check",
-      "version": "0.2.8",
+      "version": "0.2.12",
       "license": "Apache-2.0",
       "engines": {
         "node": "^22.19.0 || >=24.0.0",
@@ -4602,7 +4602,7 @@
       "url": "https://perrylink.github.io/checkers/dsh-rulefile-check/",
       "repo": "https://github.com/PerryLink/dsh-rulefile-check",
       "npm": "dsh-rulefile-check",
-      "version": "0.2.8",
+      "version": "0.2.12",
       "license": "Apache-2.0",
       "engines": {
         "node": "^22.19.0 || >=24.0.0",
@@ -4699,7 +4699,7 @@
       "url": "https://perrylink.github.io/checkers/dsh-safety-brief-check/",
       "repo": "https://github.com/PerryLink/dsh-safety-brief-check",
       "npm": "dsh-safety-brief-check",
-      "version": "0.2.9",
+      "version": "0.2.13",
       "license": "Apache-2.0",
       "engines": {
         "node": "^22.19.0 || >=24.0.0",
@@ -4804,7 +4804,7 @@
       "url": "https://perrylink.github.io/checkers/dsh-site-log-check/",
       "repo": "https://github.com/PerryLink/dsh-site-log-check",
       "npm": "dsh-site-log-check",
-      "version": "0.3.0",
+      "version": "0.3.4",
       "license": "Apache-2.0",
       "engines": {
         "node": "^22.19.0 || >=24.0.0",
@@ -4963,7 +4963,7 @@
       "url": "https://perrylink.github.io/checkers/dsh-soe-decision-check/",
       "repo": "https://github.com/PerryLink/dsh-soe-decision-check",
       "npm": "dsh-soe-decision-check",
-      "version": "0.2.14",
+      "version": "0.2.18",
       "license": "Apache-2.0",
       "engines": {
         "node": "^22.19.0 || >=24.0.0",
@@ -5065,7 +5065,7 @@
       "url": "https://perrylink.github.io/checkers/dsh-soilwater-check/",
       "repo": "https://github.com/PerryLink/dsh-soilwater-check",
       "npm": "dsh-soilwater-check",
-      "version": "0.2.8",
+      "version": "0.2.12",
       "license": "Apache-2.0",
       "engines": {
         "node": "^22.19.0 || >=24.0.0",
@@ -5167,7 +5167,7 @@
       "url": "https://perrylink.github.io/checkers/dsh-sop-sync-check/",
       "repo": "https://github.com/PerryLink/dsh-sop-sync-check",
       "npm": "dsh-sop-sync-check",
-      "version": "0.2.8",
+      "version": "0.2.12",
       "license": "Apache-2.0",
       "engines": {
         "node": "^22.19.0 || >=24.0.0",
@@ -5257,7 +5257,7 @@
       "url": "https://perrylink.github.io/checkers/dsh-spc-gbt-adapter/",
       "repo": "https://github.com/PerryLink/dsh-spc-gbt-adapter",
       "npm": "dsh-spc-gbt-adapter",
-      "version": "0.2.8",
+      "version": "0.2.12",
       "license": "Apache-2.0",
       "engines": {
         "node": "^22.19.0 || >=24.0.0",
@@ -5349,7 +5349,7 @@
       "url": "https://perrylink.github.io/checkers/dsh-tender-extract/",
       "repo": "https://github.com/PerryLink/dsh-tender-extract",
       "npm": "dsh-tender-extract",
-      "version": "0.2.11",
+      "version": "0.2.15",
       "license": "Apache-2.0",
       "engines": {
         "node": "^22.19.0 || >=24.0.0",
@@ -5445,7 +5445,7 @@
       "url": "https://perrylink.github.io/checkers/dsh-tender-matrix/",
       "repo": "https://github.com/PerryLink/dsh-tender-matrix",
       "npm": "dsh-tender-matrix",
-      "version": "0.2.14",
+      "version": "0.2.18",
       "license": "Apache-2.0",
       "engines": {
         "node": "^22.19.0 || >=24.0.0",
@@ -5540,7 +5540,7 @@
       "url": "https://perrylink.github.io/checkers/dsh-warranty-calc/",
       "repo": "https://github.com/PerryLink/dsh-warranty-calc",
       "npm": "dsh-warranty-calc",
-      "version": "0.2.10",
+      "version": "0.2.14",
       "license": "Apache-2.0",
       "engines": {
         "node": "^22.19.0 || >=24.0.0",
@@ -5648,7 +5648,7 @@
         "workflow"
       ],
       "locale": null,
-      "version": "0.14.1",
+      "version": "0.15.13",
       "versionSource": "package.json",
       "license": "Apache-2.0",
       "licenseSource": "package.json",
@@ -5674,7 +5674,7 @@
         "agent"
       ],
       "locale": null,
-      "version": "0.2.19",
+      "version": "0.2.31",
       "versionSource": "package.json",
       "license": "Apache-2.0",
       "licenseSource": "package.json",
@@ -5699,7 +5699,7 @@
         "agent"
       ],
       "locale": null,
-      "version": "0.10.2",
+      "version": "0.10.3",
       "versionSource": "package.json",
       "license": "Apache-2.0",
       "licenseSource": "package.json",
@@ -5714,6 +5714,31 @@
       "npmNameConflict": null
     },
     {
+      "slug": "dsh-bid-health-check",
+      "npm": "dsh-bid-health-check",
+      "displayName": "Bid Health Check",
+      "displayNameZh": "投标健康度检查",
+      "url": "https://perrylink.github.io/plugins/dsh-bid-health-check/",
+      "repo": "https://github.com/PerryLink/dsh-bid-health-check",
+      "categories": [
+        "tender"
+      ],
+      "locale": null,
+      "version": "0.1.6",
+      "versionSource": "npm-snapshot",
+      "license": "Apache-2.0",
+      "licenseSource": "npm-snapshot",
+      "engines": {
+        "node": "^22.19.0 || >=24.0.0",
+        "dsh": ">=0.2.1-0 <0.3.0"
+      },
+      "summary": "Locate, requirement by requirement, where a bid appears to answer a tender pack, and where it does not; weak matches and non-located items are reported without judging substantive compliance.",
+      "summaryZh": "读 RequirementsPack 与投标文件，报告哪些要求看起来有响应、哪些没有、哪些根本定位不到。",
+      "hasTranslationPair": false,
+      "catalogAliases": [],
+      "npmNameConflict": null
+    },
+    {
       "slug": "dsh-budget",
       "npm": "dsh-budget",
       "displayName": "Budget",
@@ -5724,7 +5749,7 @@
         "tools"
       ],
       "locale": null,
-      "version": "0.4.20",
+      "version": "0.4.34",
       "versionSource": "package.json",
       "license": "Apache-2.0",
       "licenseSource": "package.json",
@@ -5739,6 +5764,31 @@
       "npmNameConflict": null
     },
     {
+      "slug": "dsh-canteen-retention-check",
+      "npm": "dsh-canteen-retention-check",
+      "displayName": "Canteen Retention Check",
+      "displayNameZh": "食堂留样台账核对",
+      "url": "https://perrylink.github.io/plugins/dsh-canteen-retention-check/",
+      "repo": "https://github.com/PerryLink/dsh-canteen-retention-check",
+      "categories": [
+        "safety"
+      ],
+      "locale": null,
+      "version": "0.2.5",
+      "versionSource": "npm-snapshot",
+      "license": "Apache-2.0",
+      "licenseSource": "npm-snapshot",
+      "engines": {
+        "node": "^22.19.0 || >=24.0.0",
+        "dsh": ">=0.2.1-0 <0.3.0"
+      },
+      "summary": "Canteen food-retention ledger: the four required record elements, the 125 g minimum, the 48-hour cold-storage window and template placeholders left in a cell.",
+      "summaryZh": "核对食堂留样台账：四要素是否齐全、留样量是否达 125 克、是否冷藏满 48 小时、是否残留模板占位符。",
+      "hasTranslationPair": false,
+      "catalogAliases": [],
+      "npmNameConflict": null
+    },
+    {
       "slug": "dsh-cert-mcp",
       "npm": "dsh-cert-mcp",
       "displayName": "Certification MCP",
@@ -5749,7 +5799,7 @@
         "integration"
       ],
       "locale": null,
-      "version": "0.2.10",
+      "version": "0.2.22",
       "versionSource": "package.json",
       "license": "Apache-2.0",
       "licenseSource": "package.json",
@@ -5774,7 +5824,7 @@
         "session"
       ],
       "locale": null,
-      "version": "0.6.34",
+      "version": "0.6.45",
       "versionSource": "package.json",
       "license": "Apache-2.0",
       "licenseSource": "package.json",
@@ -5799,7 +5849,7 @@
         "integration"
       ],
       "locale": null,
-      "version": "0.4.18",
+      "version": "0.4.27",
       "versionSource": "package.json",
       "license": "Apache-2.0",
       "licenseSource": "package.json",
@@ -5824,7 +5874,7 @@
         "tools"
       ],
       "locale": null,
-      "version": "0.3.24",
+      "version": "0.3.40",
       "versionSource": "package.json",
       "license": "Apache-2.0",
       "licenseSource": "package.json",
@@ -5850,7 +5900,7 @@
         "workflow"
       ],
       "locale": "en",
-      "version": "0.2.5",
+      "version": "0.2.6",
       "versionSource": "npm-snapshot",
       "license": "Apache-2.0",
       "licenseSource": "npm-snapshot",
@@ -5872,7 +5922,7 @@
         "session"
       ],
       "locale": null,
-      "version": "0.8.15",
+      "version": "0.8.29",
       "versionSource": "package.json",
       "license": "Apache-2.0",
       "licenseSource": "package.json",
@@ -5887,6 +5937,31 @@
       "npmNameConflict": null
     },
     {
+      "slug": "dsh-construction-doc-check",
+      "npm": "dsh-construction-doc-check",
+      "displayName": "Construction Document Check",
+      "displayNameZh": "施工资料目录核对",
+      "url": "https://perrylink.github.io/plugins/dsh-construction-doc-check/",
+      "repo": "https://github.com/PerryLink/dsh-construction-doc-check",
+      "categories": [
+        "construction"
+      ],
+      "locale": null,
+      "version": "0.1.6",
+      "versionSource": "npm-snapshot",
+      "license": "Apache-2.0",
+      "licenseSource": "npm-snapshot",
+      "engines": {
+        "node": "^22.19.0 || >=24.0.0",
+        "dsh": ">=0.2.1-0 <0.3.0"
+      },
+      "summary": "Project document archive: missing required document types, stale revisions and empty files, read from names rather than contents.",
+      "summaryZh": "扫描施工项目资料目录，报告缺哪些规定资料、哪些像是过期版本、哪些文件是空的。",
+      "hasTranslationPair": false,
+      "catalogAliases": [],
+      "npmNameConflict": null
+    },
+    {
       "slug": "dsh-data-quality",
       "npm": "dsh-data-quality",
       "displayName": "Data Quality",
@@ -5897,7 +5972,7 @@
         "tools"
       ],
       "locale": null,
-      "version": "0.3.24",
+      "version": "0.3.36",
       "versionSource": "package.json",
       "license": "Apache-2.0",
       "licenseSource": "package.json",
@@ -5922,7 +5997,7 @@
         "dev"
       ],
       "locale": null,
-      "version": "0.3.25",
+      "version": "0.4.3",
       "versionSource": "package.json",
       "license": "Apache-2.0",
       "licenseSource": "package.json",
@@ -5947,7 +6022,7 @@
         "tools"
       ],
       "locale": null,
-      "version": "0.9.29",
+      "version": "0.9.44",
       "versionSource": "package.json",
       "license": "Apache-2.0",
       "licenseSource": "package.json",
@@ -5972,7 +6047,7 @@
         "tools"
       ],
       "locale": null,
-      "version": "0.2.24",
+      "version": "0.2.35",
       "versionSource": "package.json",
       "license": "Apache-2.0",
       "licenseSource": "package.json",
@@ -5987,6 +6062,31 @@
       "npmNameConflict": null
     },
     {
+      "slug": "dsh-excel-reconcile",
+      "npm": "dsh-excel-reconcile",
+      "displayName": "Excel Reconcile",
+      "displayNameZh": "Excel 两表对账",
+      "url": "https://perrylink.github.io/plugins/dsh-excel-reconcile/",
+      "repo": "https://github.com/PerryLink/dsh-excel-reconcile",
+      "categories": [
+        "tools"
+      ],
+      "locale": null,
+      "version": "0.1.7",
+      "versionSource": "npm-snapshot",
+      "license": "Apache-2.0",
+      "licenseSource": "npm-snapshot",
+      "engines": {
+        "node": "^22.19.0 || >=24.0.0",
+        "dsh": ">=0.2.1-0 <0.3.0"
+      },
+      "summary": "Join two spreadsheets on a declared key and compare declared fields within declared tolerances; it reconciles and reports differences rather than adjudicating them.",
+      "summaryZh": "按主键对齐两份 Excel/CSV 表，按容差逐字段比较，输出 Markdown 报告、JSON 结果与差异工作簿。",
+      "hasTranslationPair": false,
+      "catalogAliases": [],
+      "npmNameConflict": null
+    },
+    {
       "slug": "dsh-fast",
       "npm": "dsh-fast",
       "displayName": "Fast",
@@ -5997,7 +6097,7 @@
         "tools"
       ],
       "locale": null,
-      "version": "0.2.27",
+      "version": "0.2.40",
       "versionSource": "package.json",
       "license": "Apache-2.0",
       "licenseSource": "package.json",
@@ -6022,7 +6122,7 @@
         "knowledge"
       ],
       "locale": null,
-      "version": "0.5.1",
+      "version": "0.5.13",
       "versionSource": "package.json",
       "license": "Apache-2.0",
       "licenseSource": "package.json",
@@ -6047,7 +6147,7 @@
         "integration"
       ],
       "locale": null,
-      "version": "0.7.27",
+      "version": "0.7.37",
       "versionSource": "package.json",
       "license": "Apache-2.0",
       "licenseSource": "package.json",
@@ -6072,7 +6172,7 @@
         "knowledge"
       ],
       "locale": null,
-      "version": "0.3.23",
+      "version": "0.3.35",
       "versionSource": "package.json",
       "license": "Apache-2.0",
       "licenseSource": "package.json",
@@ -6083,6 +6183,31 @@
       "summary": "Industry research toolkit: structured company/industry dives with source capture and auditable research trails.",
       "summaryZh": "行业研究工具箱：结构化的公司与行业专题，附来源留档与可审计的研究轨迹。",
       "hasTranslationPair": true,
+      "catalogAliases": [],
+      "npmNameConflict": null
+    },
+    {
+      "slug": "dsh-invoice-ledger",
+      "npm": "dsh-invoice-ledger",
+      "displayName": "Invoice Ledger",
+      "displayNameZh": "发票台账核对",
+      "url": "https://perrylink.github.io/plugins/dsh-invoice-ledger/",
+      "repo": "https://github.com/PerryLink/dsh-invoice-ledger",
+      "categories": [
+        "quality"
+      ],
+      "locale": null,
+      "version": "0.1.8",
+      "versionSource": "npm-snapshot",
+      "license": "Apache-2.0",
+      "licenseSource": "npm-snapshot",
+      "engines": {
+        "node": "^22.19.0 || >=24.0.0",
+        "dsh": ">=0.2.1-0 <0.3.0"
+      },
+      "summary": "Invoice ledger: duplicates keyed on code + number, arithmetic, payer mismatch, date anomalies and template placeholders left in a cell.",
+      "summaryZh": "给会计/内审：核对发票台账的重复报销、价税勾稽、抬头、日期与模板占位符。",
+      "hasTranslationPair": false,
       "catalogAliases": [],
       "npmNameConflict": null
     },
@@ -6098,7 +6223,7 @@
         "tools"
       ],
       "locale": null,
-      "version": "0.1.4",
+      "version": "0.1.19",
       "versionSource": "package.json",
       "license": "Apache-2.0",
       "licenseSource": "package.json",
@@ -6122,7 +6247,7 @@
         "knowledge"
       ],
       "locale": null,
-      "version": "0.2.25",
+      "version": "0.4.7",
       "versionSource": "package.json",
       "license": "Apache-2.0",
       "licenseSource": "package.json",
@@ -6147,7 +6272,7 @@
         "model"
       ],
       "locale": null,
-      "version": "0.2.23",
+      "version": "0.2.41",
       "versionSource": "package.json",
       "license": "Apache-2.0",
       "licenseSource": "package.json",
@@ -6172,7 +6297,7 @@
         "tools"
       ],
       "locale": null,
-      "version": "0.5.17",
+      "version": "0.5.33",
       "versionSource": "package.json",
       "license": "Apache-2.0",
       "licenseSource": "package.json",
@@ -6197,7 +6322,7 @@
         "tools"
       ],
       "locale": null,
-      "version": "0.2.23",
+      "version": "0.2.37",
       "versionSource": "package.json",
       "license": "Apache-2.0",
       "licenseSource": "package.json",
@@ -6222,7 +6347,7 @@
         "integration"
       ],
       "locale": null,
-      "version": "0.6.29",
+      "version": "0.6.46",
       "versionSource": "package.json",
       "license": "Apache-2.0",
       "licenseSource": "package.json",
@@ -6247,7 +6372,7 @@
         "memory"
       ],
       "locale": null,
-      "version": "0.5.28",
+      "version": "0.5.42",
       "versionSource": "package.json",
       "license": "Apache-2.0",
       "licenseSource": "package.json",
@@ -6272,7 +6397,7 @@
         "dev"
       ],
       "locale": null,
-      "version": "0.2.26",
+      "version": "0.2.38",
       "versionSource": "package.json",
       "license": "Apache-2.0",
       "licenseSource": "package.json",
@@ -6297,7 +6422,7 @@
         "interface"
       ],
       "locale": null,
-      "version": "0.8.2",
+      "version": "0.8.12",
       "versionSource": "package.json",
       "license": "Apache-2.0",
       "licenseSource": "package.json",
@@ -6312,6 +6437,31 @@
       "npmNameConflict": null
     },
     {
+      "slug": "dsh-payroll-audit",
+      "npm": "dsh-payroll-audit",
+      "displayName": "Payroll Audit",
+      "displayNameZh": "工资表审计",
+      "url": "https://perrylink.github.io/plugins/dsh-payroll-audit/",
+      "repo": "https://github.com/PerryLink/dsh-payroll-audit",
+      "categories": [
+        "quality"
+      ],
+      "locale": null,
+      "version": "0.1.6",
+      "versionSource": "npm-snapshot",
+      "license": "Apache-2.0",
+      "licenseSource": "npm-snapshot",
+      "engines": {
+        "node": "^22.19.0 || >=24.0.0",
+        "dsh": ">=0.2.1-0 <0.3.0"
+      },
+      "summary": "Payroll against published social-insurance, housing-fund and individual-income-tax parameters, with four-valued outcomes and parameters that carry their own review date.",
+      "summaryZh": "按已核实的社保/公积金/个税参数核对工资表，逐条给出差异与依据，不代申报。",
+      "hasTranslationPair": false,
+      "catalogAliases": [],
+      "npmNameConflict": null
+    },
+    {
       "slug": "dsh-permission-rules",
       "npm": "dsh-permission-rules",
       "displayName": "Permission Rules",
@@ -6322,7 +6472,7 @@
         "workflow"
       ],
       "locale": null,
-      "version": "0.7.20",
+      "version": "0.8.17",
       "versionSource": "package.json",
       "license": "Apache-2.0",
       "licenseSource": "package.json",
@@ -6347,7 +6497,7 @@
         "workflow"
       ],
       "locale": "en",
-      "version": "0.2.11",
+      "version": "0.2.14",
       "versionSource": "package.json",
       "license": "Apache-2.0",
       "licenseSource": "package.json",
@@ -6372,7 +6522,7 @@
         "integration"
       ],
       "locale": "en",
-      "version": "0.2.5",
+      "version": "0.2.7",
       "versionSource": "npm-snapshot",
       "license": "Apache-2.0",
       "licenseSource": "npm-snapshot",
@@ -6395,7 +6545,7 @@
         "integration"
       ],
       "locale": "en",
-      "version": "0.1.3",
+      "version": "0.1.16",
       "versionSource": "package.json",
       "license": "Apache-2.0",
       "licenseSource": "package.json",
@@ -6420,7 +6570,7 @@
         "dev"
       ],
       "locale": null,
-      "version": "0.7.4",
+      "version": "0.7.11",
       "versionSource": "package.json",
       "license": "Apache-2.0",
       "licenseSource": "package.json",
@@ -6445,7 +6595,7 @@
         "knowledge"
       ],
       "locale": null,
-      "version": "0.3.39",
+      "version": "0.5.12",
       "versionSource": "package.json",
       "license": "Apache-2.0",
       "licenseSource": "package.json",
@@ -6470,7 +6620,7 @@
         "dev"
       ],
       "locale": null,
-      "version": "0.1.20",
+      "version": "0.1.26",
       "versionSource": "package.json",
       "license": "Apache-2.0",
       "licenseSource": "package.json",
@@ -6496,7 +6646,7 @@
         "knowledge"
       ],
       "locale": null,
-      "version": "2.1.1",
+      "version": "2.2.4",
       "versionSource": "package.json",
       "license": "Apache-2.0",
       "licenseSource": "package.json",
@@ -6521,7 +6671,7 @@
         "integration"
       ],
       "locale": null,
-      "version": "0.1.23",
+      "version": "0.1.34",
       "versionSource": "package.json",
       "license": "Apache-2.0",
       "licenseSource": "package.json",
@@ -6546,7 +6696,7 @@
         "knowledge"
       ],
       "locale": null,
-      "version": "0.3.30",
+      "version": "0.4.13",
       "versionSource": "package.json",
       "license": "Apache-2.0",
       "licenseSource": "package.json",
@@ -6561,6 +6711,31 @@
       "npmNameConflict": null
     },
     {
+      "slug": "dsh-safety-ledger-check",
+      "npm": "dsh-safety-ledger-check",
+      "displayName": "Safety Ledger Check",
+      "displayNameZh": "施工安全资格台账核对",
+      "url": "https://perrylink.github.io/plugins/dsh-safety-ledger-check/",
+      "repo": "https://github.com/PerryLink/dsh-safety-ledger-check",
+      "categories": [
+        "construction"
+      ],
+      "locale": null,
+      "version": "0.1.5",
+      "versionSource": "npm-snapshot",
+      "license": "Apache-2.0",
+      "licenseSource": "npm-snapshot",
+      "engines": {
+        "node": "^22.19.0 || >=24.0.0",
+        "dsh": ">=0.2.1-0 <0.3.0"
+      },
+      "summary": "Site safety-qualification ledger: training hours, the four record elements, and special-operation certificate validity against the dates the person worked.",
+      "summaryZh": "核对施工安全资格台账：三级教育与学时、培训档案四要素、特种作业证书、有效期、工种匹配、六个月实习期。",
+      "hasTranslationPair": false,
+      "catalogAliases": [],
+      "npmNameConflict": null
+    },
+    {
       "slug": "dsh-score",
       "npm": "dsh-score",
       "displayName": "Score",
@@ -6571,7 +6746,7 @@
         "dev"
       ],
       "locale": null,
-      "version": "0.2.26",
+      "version": "0.2.38",
       "versionSource": "package.json",
       "license": "Apache-2.0",
       "licenseSource": "package.json",
@@ -6596,7 +6771,7 @@
         "session"
       ],
       "locale": null,
-      "version": "0.7.19",
+      "version": "0.7.22",
       "versionSource": "package.json",
       "license": "Apache-2.0",
       "licenseSource": "package.json",
@@ -6621,7 +6796,7 @@
         "session"
       ],
       "locale": null,
-      "version": "0.2.31",
+      "version": "0.3.18",
       "versionSource": "package.json",
       "license": "Apache-2.0",
       "licenseSource": "package.json",
@@ -6646,7 +6821,7 @@
         "agent"
       ],
       "locale": null,
-      "version": "2.2.26",
+      "version": "2.2.30",
       "versionSource": "package.json",
       "license": "Apache-2.0",
       "licenseSource": "package.json",
@@ -6661,6 +6836,31 @@
       "npmNameConflict": null
     },
     {
+      "slug": "dsh-table-ingest",
+      "npm": "dsh-table-ingest",
+      "displayName": "Table Ingest",
+      "displayNameZh": "表格入库",
+      "url": "https://perrylink.github.io/plugins/dsh-table-ingest/",
+      "repo": "https://github.com/PerryLink/dsh-table-ingest",
+      "categories": [
+        "tools"
+      ],
+      "locale": null,
+      "version": "0.2.6",
+      "versionSource": "npm-snapshot",
+      "license": "Apache-2.0",
+      "licenseSource": "npm-snapshot",
+      "engines": {
+        "node": "^22.19.0 || >=24.0.0",
+        "dsh": ">=0.2.1-0 <0.3.0"
+      },
+      "summary": "Convert .docx/.xlsx/.xlsm/.csv/.tsv tables into the table JSON the rule checkers consume, and say when it could not rather than guessing.",
+      "summaryZh": "把 docx/xlsx/csv 转成规则检查器能吃的表格 JSON，带候选表、表头识别、预览与置信度。",
+      "hasTranslationPair": false,
+      "catalogAliases": [],
+      "npmNameConflict": null
+    },
+    {
       "slug": "dsh-talk",
       "npm": "dsh-talk",
       "displayName": "Talk",
@@ -6671,7 +6871,7 @@
         "tools"
       ],
       "locale": null,
-      "version": "0.3.26",
+      "version": "0.3.40",
       "versionSource": "package.json",
       "license": "Apache-2.0",
       "licenseSource": "package.json",
@@ -6696,7 +6896,7 @@
         "agent"
       ],
       "locale": null,
-      "version": "1.0.8",
+      "version": "1.0.9",
       "versionSource": "package.json",
       "license": "Apache-2.0",
       "licenseSource": "package.json",
@@ -6711,6 +6911,31 @@
       "npmNameConflict": null
     },
     {
+      "slug": "dsh-tender-requirements",
+      "npm": "dsh-tender-requirements",
+      "displayName": "Tender Requirements",
+      "displayNameZh": "招标要求抽取",
+      "url": "https://perrylink.github.io/plugins/dsh-tender-requirements/",
+      "repo": "https://github.com/PerryLink/dsh-tender-requirements",
+      "categories": [
+        "tender"
+      ],
+      "locale": null,
+      "version": "0.2.7",
+      "versionSource": "npm-snapshot",
+      "license": "Apache-2.0",
+      "licenseSource": "npm-snapshot",
+      "engines": {
+        "node": "^22.19.0 || >=24.0.0",
+        "dsh": ">=0.2.1-0 <0.3.0"
+      },
+      "summary": "Extract deadlines, deposit, validity, ceiling, bid composition and copy counts from a tender document; items that were not found are printed too, rather than silently omitted.",
+      "summaryZh": "从招标文件抽取关键信息：前附表的时间与保证金、投标文件组成与份数，并逐项报告是否检索到。",
+      "hasTranslationPair": false,
+      "catalogAliases": [],
+      "npmNameConflict": null
+    },
+    {
       "slug": "dsh-test-drive",
       "npm": "dsh-test-drive",
       "displayName": "Test Drive",
@@ -6721,7 +6946,7 @@
         "dev"
       ],
       "locale": null,
-      "version": "0.3.24",
+      "version": "0.3.37",
       "versionSource": "package.json",
       "license": "Apache-2.0",
       "licenseSource": "package.json",
@@ -6746,7 +6971,7 @@
         "integration"
       ],
       "locale": null,
-      "version": "0.1.22",
+      "version": "0.1.30",
       "versionSource": "package.json",
       "license": "Apache-2.0",
       "licenseSource": "package.json",
@@ -6771,7 +6996,7 @@
         "tools"
       ],
       "locale": null,
-      "version": "0.2.24",
+      "version": "0.3.17",
       "versionSource": "package.json",
       "license": "Apache-2.0",
       "licenseSource": "package.json",
