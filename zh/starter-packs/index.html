@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>5 套角色 Starter Pack 与证据覆盖徽章 — PerryLink DSH 插件家族</title>
+<meta name="description" content="面向研发安全、科研学术、财法投研、公文政企、日常效率的 5 套 DeepSeek Harness 角色精选安装组合，附 direct / derived 证据覆盖徽章说明。">
+<style>
+:root{color-scheme:light dark;--fg:#1a1a1a;--muted:#5b6470;--bg:#fff;--panel:#f6f7f9;--line:#dfe3e8;--accent:#0b5fff;--ok:#137333;--warn:#8a5300}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--fg:#e8eaed;--muted:#9aa3ad;--bg:#14171a;--panel:#1c2024;--line:#2c3238;--accent:#7aa7ff;--ok:#81c995;--warn:#e0b070}}
+:root[data-theme="dark"]{color-scheme:dark;--fg:#e8eaed;--muted:#9aa3ad;--bg:#14171a;--panel:#1c2024;--line:#2c3238;--accent:#7aa7ff;--ok:#81c995;--warn:#e0b070}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans SC","Microsoft YaHei",sans-serif}
+.wrap{max-width:60rem;margin:0 auto;padding:0 1.1rem}
+header.site{border-bottom:1px solid var(--line);background:var(--panel)}
+header.site .wrap{display:flex;flex-wrap:wrap;gap:.5rem 1.2rem;align-items:baseline;padding:.85rem 1.1rem}
+header.site .brand{font-weight:700;color:var(--fg);text-decoration:none}
+header.site nav{display:flex;flex-wrap:wrap;gap:.4rem 1rem;font-size:.94rem}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+main{padding:1.6rem 0 3rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(17rem,1fr));gap:.85rem;margin:1rem 0}
+.card{border:1px solid var(--line);border-radius:6px;padding:.95rem 1.05rem;background:var(--panel)}
+.card h2{margin:.1rem 0 .45rem;font-size:1.08rem}
+.badge{display:inline-block;font-size:.76rem;border:1px solid var(--line);border-radius:99px;padding:.08rem .55rem;margin-right:.35rem;background:var(--bg)}
+.badge-direct{border-color:var(--ok);color:var(--ok);font-weight:600}
+.badge-derived{border-color:var(--warn);color:var(--warn);font-weight:600}
+pre{background:var(--bg);border:1px solid var(--line);border-radius:5px;padding:.65rem .8rem;overflow-x:auto;font-size:.84rem}
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="../">PerryLink DSH 插件家族</a>
+    <nav>
+      <a href="../">中文首页</a>
+      <a href="./">角色 Starter Pack</a>
+      <a href="../../starter-packs/">English</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <h1>5 套角色 Starter Pack</h1>
+  <p>按角色精选的最小可用组合，避免一次性安装过多冗余插件。每项核查能力均显式标注证据覆盖等级：</p>
+  <p>
+    <span class="badge badge-direct">direct</span> 直接对应法定条文、国家标准或公开规范原文（确定性核查）。
+    <span class="badge badge-derived">derived</span> 由原则或机构细则派生（默认提示级告警，不越权定性）。
+  </p>
+
+  <div class="grid">
+    <section class="card">
+      <h2>1. 研发与工程安全</h2>
+      <p><span class="badge badge-direct">direct</span> <span class="badge badge-derived">derived</span></p>
+      <p>安全审批、权限与配额主控、LSP 动作、交付门禁与离线体检清理。</p>
+      <pre><code>dsh plugin add dsh-auto-review dsh-permission-rules dsh-lsp-actions dsh-doublecheck dsh-clinic</code></pre>
+    </section>
+
+    <section class="card">
+      <h2>2. 科研学术与基金申报</h2>
+      <p><span class="badge badge-direct">direct</span> <span class="badge badge-derived">derived</span></p>
+      <p>深度研报、GB/T 7714 零幻觉引文核验、国自然申报形式核查与声明式规则包。</p>
+      <pre><code>dsh plugin add dsh-research-report dsh-cite-verify dsh-nsfc-form-check dsh-rulepacks dsh-data-quality</code></pre>
+    </section>
+
+    <section class="card">
+      <h2>3. 金融投研与法务合规</h2>
+      <p><span class="badge badge-direct">direct</span> <span class="badge badge-derived">derived</span></p>
+      <p>公募基金投研、证据与诉状形式预检、结构化 PII 脱敏与制裁名单时效门禁。</p>
+      <pre><code>dsh plugin add dsh-fund-research dsh-evidence-check dsh-pleading-draft dsh-mask dsh-sanctions</code></pre>
+    </section>
+
+    <section class="card">
+      <h2>4. 政企公文与归档留痕</h2>
+      <p><span class="badge badge-direct">direct</span> <span class="badge badge-derived">derived</span></p>
+      <p>GB/T 9704 公文格式核查、档案归档完整性、无损 OOXML 修订留痕与统一报告渲染。</p>
+      <pre><code>dsh plugin add dsh-gongwen-word-check dsh-archive-check dsh-docx-redline dsh-check-pack</code></pre>
+    </section>
+
+    <section class="card">
+      <h2>5. 日常效率与跨会话记忆</h2>
+      <p><span class="badge badge-derived">derived</span></p>
+      <p>跨会话记忆、MCP 面板治理、参数静默自愈、多目录同步与 GB18030 表格入库。</p>
+      <pre><code>dsh plugin add dsh-memento dsh-mcp-panel dsh-param-repair dsh-session-sync dsh-table-ingest</code></pre>
+    </section>
+  </div>
+</main>
+<script src="../../theme.js" defer></script>
+</body>
+</html>
