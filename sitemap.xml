@@ -561,6 +561,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://perrylink.github.io/starter-packs/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://perrylink.github.io/zh/starter-packs/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://perrylink.github.io/zh/checkers/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
