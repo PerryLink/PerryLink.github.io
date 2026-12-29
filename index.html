@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>PerryLink DSH Plugin Family — 53 compliance checkers, 9 newer compliance tools, 29 domain tools and 5 scenario packs for DeepSeek Harness</title>
-<meta name="description" content="For DeepSeek Harness: 53 core Chinese-canonical compliance checkers plus 9 newer compliance tools, 29 domain tools with runnable quickstarts, and 5 end-to-end scenario packs. A task-first plugin index and 134 Chinese-titled entries are served alongside.">
+<title>PerryLink DSH Plugin Family — 53 compliance checkers and 263 other plugins for DeepSeek Harness</title>
+<meta name="description" content="For DeepSeek Harness: 53 core Chinese-canonical compliance checkers plus 263 other plugins — 316 catalogued packages in all — and 5 end-to-end scenario packs. Versions, licences, rule counts and install commands.">
 <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large">
 <link rel="canonical" href="https://perrylink.github.io/">
 <link rel="alternate" hreflang="en" href="https://perrylink.github.io/">
@@ -72,7 +72,7 @@ footer.site p{margin:.4rem 0}
       "@type": "WebSite",
       "name": "PerryLink DSH Plugin Family",
       "url": "https://perrylink.github.io/",
-      "description": "The PerryLink DSH plugin family for DeepSeek Harness: 53 core Chinese-canonical compliance checkers, 9 newer compliance tools, 46 general-purpose plugins, 29 domain tools, and 5 scenario packs. Versions, licences, rule counts and install commands.",
+      "description": "The PerryLink DSH plugin family for DeepSeek Harness: 53 core Chinese-canonical compliance checkers and 263 other plugins (316 catalogued packages in all), plus 5 scenario packs. Versions, licences, rule counts and install commands.",
       "inLanguage": [
         "en",
         "zh-Hans"
@@ -476,28 +476,26 @@ footer.site p{margin:.4rem 0}
   <div class="wrap">
 
 <h1>PerryLink DSH Plugin Family</h1>
-<p class="lede">53 compliance checkers, 46 general-purpose plugins and 9 newer compliance tools for DeepSeek Harness. This page is the orientation; the two indexes below are where the actual listings are.</p>
+<p class="lede">53 compliance checkers and 263 other plugins (254 other plugins plus 9 newer compliance tools) for DeepSeek Harness. This page is the orientation; the indexes below are where the actual listings are.</p>
 
-<section id="update-2026-11-03" class="update">
-<h2>What changed on 2026-11-03</h2>
+<section id="update-2026-12-29" class="update">
+<h2>What changed on 2026-12-29</h2>
 <ul>
-<li><strong>All 29 domain tools are GA.</strong> <code>dsh-einvoice 0.2.0</code>, <code>dsh-bankrec 0.1.0</code> and <code>dsh-docx-redline 0.1.0</code> shipped first, followed by <code>dsh-legal-clause</code>, <code>dsh-ap-three-way</code>, <code>dsh-qms-capa</code>, <code>dsh-freight-audit</code>, <code>dsh-travel-recon</code> and <code>dsh-ghg</code> at <code>0.1.0</code>. Their tool names and CLI surface are now covered by a compatibility promise. <a href="./dsh-plugins/GA-READINESS.md">GA checklist</a></li>
-<li><strong>29 domain tools, all with a runnable first run.</strong> Every one scores 10/10 on the non-developer packaging standard: a sample inside the tarball, a one-line prompt, a four-line permission block, human-readable errors and a real capture. <a href="./dsh-plugins/PACKAGE-STANDARD.md">Standard</a> · <a href="./dsh-plugins/market.html">Browse by task</a></li>
-<li><strong>Five scenario packs</strong> run end to end on synthetic data: finance (invoice → dedupe → three-way match → bank rec → archive), contract, procurement, HR and construction. <a href="./dsh-plugins/packs/finance.html">Finance</a> · <a href="./dsh-plugins/packs/contract.html">Contract</a> · <a href="./dsh-plugins/packs/procurement.html">Procurement</a> · <a href="./dsh-plugins/packs/hr.html">HR</a> · <a href="./dsh-plugins/packs/construction.html">Construction</a></li>
-<li><strong>A task-first market index.</strong> 136 entries, all with Chinese titles, served as format&nbsp;1 <a href="./dsh-plugins/market/index.json">index.json</a> for the DSH plugin market. A retrieval experiment answers 14 of 16 everyday questions in the top three. <a href="./dsh-plugins/EXPERIMENT-F1-F2.md">Experiment notes</a></li>
-<li><strong>Printer-ready session sheet.</strong> <a href="./dsh-plugins/f2-session-sheet.html">F2 observation form</a> for the five-person first-run test, and every one of the 62 compliance checkers now ships a runnable first-run sample.</li>
-<li><strong>F2 rehearsal passes 5/5.</strong> The five role cards (finance, legal, HR, procurement, admin) each run end to end in seconds; <code>scripts/f2-rehearsal.mjs</code> records the timing. <a href="./dsh-plugins/f2-session-sheet.html">Human session sheet</a></li>
-<li><strong>Two experiments, both scripted.</strong> <code>f1-retrieval</code> measures whether an everyday question finds the right plugin; <code>first-run-smoke</code> packs a tarball, unpacks it and runs the bundled sample the way a new user would.</li>
-<li><strong>Published upstream.</strong> The family is introduced in the harness’s <a href="https://github.com/deepseek-ai/deepseek-harness/discussions/11954">Show Your Plugins</a> discussion, and the five host-side gaps are filed as <a href="https://github.com/deepseek-ai/deepseek-harness/discussions/11955">a separate idea thread</a>.</li>
+<li><strong>The public catalogue now covers all 316 submitted packages.</strong> <a href="./catalog.json">catalog.json</a> and the <a href="./plugins/">plugin index</a> list the 53 core compliance checkers and 263 other plugins; every version and licence was re-read from the package manifest on this date.</li>
+<li><strong>The missing groups are now included:</strong> 56 perrylink-dsh-suite packages, 25 dsh-os / dsh-os-suite modules, 71 plugins submitted in December 2026, and 2 external-repository plugins. The complete one-line-per-package index is <a href="https://github.com/PerryLink/PerryLink/blob/main/FAMILY.md">FAMILY.md</a>.</li>
+<li><strong>Licence mix:</strong> 297 Apache-2.0 and 19 MIT packages; every entry carries its version, licence, runtime range and install command.</li>
+<li><strong>Compliance checkers unchanged and complete:</strong> 53 checkers in 10 profession groups, 408 rules; the 148 rules derived from principle remain labelled as such.</li>
+<li><strong>Scenario packs:</strong> the five end-to-end starter packs remain at <a href="./starter-packs/">/starter-packs/</a>.</li>
 </ul>
-<p class="lede">Family totals: 137 roster rows (126 active, 8 frozen, 3 retired), plus 19 catalog-only research plugins and their data repository, the catalog-only <a href="https://github.com/PerryLink/dsh-translate">dsh-translate</a> full-page translator, and the roster-external <a href="https://github.com/PerryLink/dsh-sherlock">dsh-sherlock</a> runtime plugin.</p>
+<p class="lede">Family totals: 316 catalogued packages (53 compliance checkers + 263 other plugins), 53 checkers in 10 profession groups, plus 5 scenario packs.</p>
 </section>
 <h2 id="what">What this family is</h2>
 <p>Two plugin families that share an author and a contract, published to npm and developed in the open on GitHub.</p>
 <p><strong>The compliance checkers</strong> (53 plugins) take a document — a hazardous-chemical register, a medical record front sheet, a bid response, a FMEA worksheet, a letter of credit — and compare it, item by item, against the regulations, national standards and ministry documents the plugin declares as its basis. Each plugin ships a versioned rule pack as data, not code, so the rule set can be replaced without touching the plugin. The output is a list of differences with positions and the clause each difference was checked against. The family's standing rule is that the plugins <em>list differences; they do not adjudicate</em> — no compliance verdicts, no liability findings, no substitutes for a reviewer.</p>
 <p>Those 53 plugins are Chinese-canonical and documented in Chinese, because the documents they check against are Chinese. They are indexed under <a href="./zh/checkers/">核查插件总览</a>, grouped by profession, with a decision table at <a href="./zh/checkers/choose/">该用哪个核查插件</a> that maps “what document do I have?” to “which plugin do I run?”.</p>
-<p><strong>The general-purpose plugins</strong> (46 plugins) extend DeepSeek Harness itself: tools, model routing, session management, memory, observability, integrations and development quality gates. They are grouped by category at <a href="./plugins/">/plugins/</a>.</p>
+<p><strong>The other plugins</strong> (254 plugins) extend DeepSeek Harness itself and run local domain workflows: tools, model routing, session management, memory, observability, integrations, development quality gates, finance, legal, research, data and more. They are grouped by category at <a href="./plugins/">/plugins/</a>.</p>
 <p><strong>The newer compliance tools</strong> (9 tools) belong to the compliance collection but are not part of the 53-core checker index; they are listed with the other non-checker entries in the <a href="./plugins/">/plugins/</a> index.</p>
+<p><strong>The full public catalogue</strong> is 316 packages. <a href="https://github.com/PerryLink/PerryLink/blob/main/FAMILY.md">FAMILY.md</a> is the complete one-line-per-package index, and <a href="./catalog.json">catalog.json</a> is the machine-readable form used by the site.</p>
 
 <h2 id="checkers">The 53 compliance checkers, by profession</h2>
 <ul>
@@ -517,9 +515,9 @@ footer.site p{margin:.4rem 0}
 <h2 id="numbers">Numbers, as of this build</h2>
 <dl class="meta">
   <dt>Compliance checkers</dt><dd>53</dd>
-  <dt>General-purpose plugins</dt><dd>46</dd>
+  <dt>Other plugins</dt><dd>254</dd>
   <dt>Newer compliance tools</dt><dd>9</dd>
-  <dt>Catalogue entries</dt><dd>108</dd>
+  <dt>Catalogue entries</dt><dd>316</dd>
   <dt>Profession groups</dt><dd>10</dd>
   <dt>Rules across all checkers</dt><dd>408</dd>
   <dt>Rules that are direct clause comparisons</dt><dd>90</dd>
@@ -528,7 +526,7 @@ footer.site p{margin:.4rem 0}
   <dt>Rules marked “clause not obtained this time”</dt><dd>148</dd>
   <dt>Checkers with no direct-clause rule</dt><dd>31</dd>
   <dt>Checkers using the error severity</dt><dd>6</dd>
-  <dt>Licences</dt><dd>Apache-2.0 (108)</dd>
+  <dt>Licences</dt><dd>Apache-2.0 (297), MIT (19)</dd>
 </dl>
 <div class="note">
 <p>The citation count is the point of this family, so it is stated plainly: of 408 rules, 148 rest on a clause whose verbatim text could not be obtained. Those rules are labelled <em>derived from principle</em>, their severity is capped at <em>warn</em>, and the rule pack says so in the field where the quotation would go. Nothing is paraphrased and then presented as a quotation.</p>
@@ -538,7 +536,8 @@ footer.site p{margin:.4rem 0}
 <ul>
 <li><a href="./zh/checkers/choose/">该用哪个核查插件</a> — decision table: profession/scenario → plugin → standards → install command. Chinese.</li>
 <li><a href="./zh/checkers/">核查插件总览</a> — all 53 checkers grouped by profession. Chinese.</li>
-<li><a href="./plugins/">Plugins</a> — all 55 non-checker plugins (46 general-purpose plus 9 newer compliance tools) by category. English.</li>
+<li><a href="./plugins/">Plugins</a> — all 263 non-checker plugins (254 other plugins plus 9 newer compliance tools) by category. English.</li>
+<li><a href="https://github.com/PerryLink/PerryLink/blob/main/FAMILY.md">FAMILY.md</a> — the complete index of 316 public packages plus non-package standards, guides, toolchain, catalogs, research and retired entries.</li>
 <li><a href="./zh/">中文首页</a> — the same orientation in Chinese.</li>
 <li><a href="./catalog.json">catalog.json</a> — the whole catalog as machine-readable JSON.</li>
 </ul>

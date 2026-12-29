@@ -9,11 +9,13 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const SITE = 'https://perrylink.github.io';
 const EXPECTED = {
   checkers: 53,
-  plugins: 55,
+  plugins: 263,
   newerComplianceTools: 9,
-  generalPurpose: 46,
-  catalogEntries: 108,
-  licenses: 108,
+  otherPlugins: 254,
+  catalogEntries: 316,
+  licenses: 316,
+  apache: 297,
+  mit: 19,
 };
 const NEWER_COMPLIANCE_TOOLS = [
   'dsh-bid-health-check',
@@ -116,8 +118,8 @@ const newer = (catalog.plugins || []).filter((p) => NEWER_COMPLIANCE_TOOLS.inclu
 if (newer.length !== EXPECTED.newerComplianceTools) {
   addError(`catalog newer compliance tools = ${newer.length}, expected ${EXPECTED.newerComplianceTools}`);
 }
-if ((catalog.plugins?.length || 0) - newer.length !== EXPECTED.generalPurpose) {
-  addError(`catalog general-purpose plugins = ${(catalog.plugins?.length || 0) - newer.length}, expected ${EXPECTED.generalPurpose}`);
+if ((catalog.plugins?.length || 0) - newer.length !== EXPECTED.otherPlugins) {
+  addError(`catalog other plugins = ${(catalog.plugins?.length || 0) - newer.length}, expected ${EXPECTED.otherPlugins}`);
 }
 if ((catalog.checkers?.length || 0) + (catalog.plugins?.length || 0) !== EXPECTED.catalogEntries) {
   addError(`catalog entries = ${(catalog.checkers?.length || 0) + (catalog.plugins?.length || 0)}, expected ${EXPECTED.catalogEntries}`);
@@ -131,12 +133,18 @@ for (const [key, expected] of [
 ]) {
   if (counts[key] !== expected) addError(`catalog.generated.counts.${key} = ${counts[key]}, expected ${expected}`);
 }
+const ALLOWED_LICENSES = new Set(['Apache-2.0', 'MIT']);
 for (const list of [catalog.checkers || [], catalog.plugins || []]) {
-  const licenses = list.filter((p) => p.license !== 'Apache-2.0');
-  if (licenses.length) addError(`${licenses.length} catalog entries have a non-Apache-2.0 licence; expected ${EXPECTED.licenses} Apache-2.0 entries`);
+  const bad = list.filter((p) => !ALLOWED_LICENSES.has(p.license));
+  if (bad.length) addError(`${bad.length} catalog entries have a licence other than Apache-2.0 or MIT`);
+}
+for (const [key, expected] of [['Apache-2.0', EXPECTED.apache], ['MIT', EXPECTED.mit]]) {
+  if (counts.licenses?.[key] !== expected) {
+    addError(`catalog.generated.counts.licenses[${key}] = ${counts.licenses?.[key]}, expected ${expected}`);
+  }
 }
 if ((catalog.checkers?.length || 0) + (catalog.plugins?.length || 0) !== EXPECTED.licenses) {
-  addError(`catalog Apache-2.0 licence count = ${(catalog.checkers?.length || 0) + (catalog.plugins?.length || 0)}, expected ${EXPECTED.licenses}`);
+  addError(`catalog licence count = ${(catalog.checkers?.length || 0) + (catalog.plugins?.length || 0)}, expected ${EXPECTED.licenses}`);
 }
 
 // --- JSON parse ------------------------------------------------------------
@@ -223,23 +231,23 @@ for (const slug of NEWER_COMPLIANCE_TOOLS) {
   }
 }
 for (const file of htmlFiles.filter((f) => /^plugins\/[^/]+\/index\.html$/.test(f))) {
-  if (!readFile(file).includes('All 55 non-checker plugins')) {
-    addError(`${file}: missing "All 55 non-checker plugins" label`);
+  if (!readFile(file).includes('All 263 non-checker plugins')) {
+    addError(`${file}: missing "All 263 non-checker plugins" label`);
   }
 }
 
 // --- homepage count checks ------------------------------------------------
 const homeChecks = [
   ['index.html', '<dt>Compliance checkers</dt><dd>53</dd>'],
-  ['index.html', '<dt>General-purpose plugins</dt><dd>46</dd>'],
+  ['index.html', '<dt>Other plugins</dt><dd>254</dd>'],
   ['index.html', '<dt>Newer compliance tools</dt><dd>9</dd>'],
-  ['index.html', '<dt>Catalogue entries</dt><dd>108</dd>'],
-  ['index.html', '<dt>Licences</dt><dd>Apache-2.0 (108)</dd>'],
+  ['index.html', '<dt>Catalogue entries</dt><dd>316</dd>'],
+  ['index.html', '<dt>Licences</dt><dd>Apache-2.0 (297), MIT (19)</dd>'],
   ['zh/index.html', '<dt>核查插件</dt><dd>53 个</dd>'],
-  ['zh/index.html', '<dt>通用插件</dt><dd>46 个</dd>'],
+  ['zh/index.html', '<dt>其他插件</dt><dd>254 个</dd>'],
   ['zh/index.html', '<dt>新合规工具</dt><dd>9 个</dd>'],
-  ['zh/index.html', '<dt>名册条目</dt><dd>108 个</dd>'],
-  ['zh/index.html', '<dt>许可</dt><dd>Apache-2.0（108 个）</dd>'],
+  ['zh/index.html', '<dt>名册条目</dt><dd>316 个</dd>'],
+  ['zh/index.html', '<dt>许可</dt><dd>Apache-2.0（297 个）+ MIT（19 个）</dd>'],
 ];
 for (const [file, expected] of homeChecks) {
   if (!readFile(file).includes(expected)) addError(`${file}: missing count row ${expected}`);
@@ -282,4 +290,4 @@ if (errors.length) {
   for (const error of errors) console.error(`- ${error}`);
   process.exit(1);
 }
-console.log(`Site check OK: ${EXPECTED.checkers} checkers, ${EXPECTED.plugins} non-checker plugins (${EXPECTED.generalPurpose} general-purpose + ${EXPECTED.newerComplianceTools} newer compliance tools), ${EXPECTED.catalogEntries} catalogue entries, ${htmlFiles.length} HTML pages, ${files.filter((f) => f.endsWith('.json')).length} JSON files, links resolved, versions matched, sitemap covers all primary pages.`);
+console.log(`Site check OK: ${EXPECTED.checkers} checkers, ${EXPECTED.plugins} non-checker plugins (${EXPECTED.otherPlugins} other plugins + ${EXPECTED.newerComplianceTools} newer compliance tools), ${EXPECTED.catalogEntries} catalogue entries, ${EXPECTED.apache} Apache-2.0 + ${EXPECTED.mit} MIT, ${htmlFiles.length} HTML pages, ${files.filter((f) => f.endsWith('.json')).length} JSON files, links resolved, versions matched, sitemap covers all primary pages.`);
