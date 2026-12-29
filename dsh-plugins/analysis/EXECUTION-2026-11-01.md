@@ -30,7 +30,7 @@ This is the completion record for the plan in [DSH-PLUGIN-PORTFOLIO-ANALYSIS-202
 - [x] `RELEASE-MANIFEST.md` rewritten to the 15 + 2 current release instead of old scoped versions.
 - [x] Fixture/acceptance links in 17 packages × 5 READMEs changed to absolute GitHub URLs.
 - [x] Profile 15-package sentence corrected to 8 active + 7 frozen; catalog count 126; compliance badge.
-- [x] Nine newer compliance tools added to the catalog; marked `roster:false` (not in `dsh-kit/plugins.txt`).
+- [x] Nine newer compliance tools added to the catalog; marked `roster:false` (not in `perrylink-dsh-kit/plugins.txt`).
 
 ## P1
 
@@ -75,8 +75,8 @@ This is the completion record for the plan in [DSH-PLUGIN-PORTFOLIO-ANALYSIS-202
 
 ### Roster closure
 
-- [ROSTER.md](../../ROSTER.md) defines the exact three surfaces: 125 family rows (107/15/3), 96 `dsh-kit` install specs (43 default + 53 opt-in), and 126 catalog records (122 shared + 3 family-only infrastructure + 4 catalog-only).
-- `dsh-kit/family.txt` adds a separate 117-package family installer (39 + 53 + 10 + 15); it excludes the two domain suites, 3 retired packages and 3 support repositories.
+- [ROSTER.md](../../ROSTER.md) defines the exact three surfaces: 125 family rows (107/15/3), 96 `perrylink-dsh-kit` install specs (43 default + 53 opt-in), and 126 catalog records (122 shared + 3 family-only infrastructure + 4 catalog-only).
+- `perrylink-dsh-kit/family.txt` adds a separate 117-package family installer (39 + 53 + 10 + 15); it excludes the two domain suites, 3 retired packages and 3 support repositories.
 - `family.json` now carries `installScope`; the generated taxonomy page has an install-scope filter and 125 per-package pages.
 
 ### Mirrors

@@ -17,7 +17,7 @@
 3. **`dsh-catalog` 的 18 个 group 也不一致。** 「质量」同时装 FMEA/PPAP/SPC 和 eval 工具；「安全」同时装 prompt 安全和危化品/电力安全；「集成」同时装 GitHub、翻译、自动分层；`categories` slug 里 `tools` / `dev` / `customs` / `safety` 混用。它适合作为“旧家族的域标签”，不适合作为面向第三方的稳定分类。
 4. **风格不是“全部统一”，而是“三代并存”。** 62 个 checker 最统一（62/62 五语、标准文件、icon、screenshots）；17 个领域包紧随其后（17/17 五语、标准文件、icon，但 0 个 screenshots.json）；54 个主线目录最 heterogeneous（五语 45/54、PRIVACY 0/54、icon 2/54、README 5–26 节）。**新批次不是问题，旧主线才是风格债。**
 5. **`62 checkers` 这个数字本身不准确。** 62 = 53 个 opt-in 核心核查器 + 9 个 2026-10 之后的新工具；后者里 6 个是 checker/audit，3 个是 workbench（`dsh-excel-reconcile`、`dsh-table-ingest`、`dsh-tender-requirements`）。更准确的说法是 **“59 个 checker-first + 3 个 compliance workbench”**，或 **“62 个 compliance tools”**。
-6. **市场化的第一问题不是再写 README，而是“四个索引各说各话”。** profile 说 125、`dsh-catalog` 99、`dsh-kit/plugins.txt` 92、`dsh-plugins` 17；其中 `dsh-catalog` 缺 17 个领域包 + 9 个新合规工具，`plugins.txt` 缺这 26 个。没有单一 canonical catalog，任何分类都会继续漂移。
+6. **市场化的第一问题不是再写 README，而是“四个索引各说各话”。** profile 说 125、`dsh-catalog` 99、`perrylink-dsh-kit/plugins.txt` 92、`dsh-plugins` 17；其中 `dsh-catalog` 缺 17 个领域包 + 9 个新合规工具，`plugins.txt` 缺这 26 个。没有单一 canonical catalog，任何分类都会继续漂移。
 
 ---
 
@@ -29,7 +29,7 @@
 |---|---:|---|---|
 | profile 口径 roster | 125 | `PerryLink/perrylink` README | 127 个声明 `dsh.bundle.patch`，减去 2 条退役走廊腿 |
 | active / frozen / retired | 107 / 15 / 3 | 同上 | 对外主口径 |
-| `dsh-kit/plugins.txt` install specs | 92 | `plugins/dsh-kit/plugins.txt` | 39 主线 + 53 核心 checker；不含 9 个新工具、17 个领域包 |
+| `perrylink-dsh-kit/plugins.txt` install specs | 92 | `plugins/perrylink-dsh-kit/plugins.txt` | 39 主线 + 53 核心 checker；不含 9 个新工具、17 个领域包 |
 | 合规插件目录 | 62 | `plugins/checkers/*` | 53 个在 `plugins.txt`，9 个不在 |
 | 领域包 + 套件 | 17 | `04-build/dsh-*` | 15 个包 + 2 个 suite |
 | `dsh-catalog` 条目 | 99 | `plugins/dsh-catalog/data/packages.json` | 53 checker + 39 主线 + 7 个其他/退役/第三方；不含 9 + 17 |
@@ -149,7 +149,7 @@ checker 家族的真正契约不是“输入一个文件、输出一堆提示”
 | 🔬 Research | 保留为 `category=research` | 与 content 分开 |
 | ✅ Compliance checkers & tools | 降为 `collection=compliance` + `category=compliance`/`data` | 59 checker-first + 3 workbench；不要再把 62 当同一种东西 |
 | 🏢 Finance, legal & operations | 改为 `category=business-ops` + domain 子标签；suite 单列 | 财务/法务/ESG/质量/贸易/物流/文档/BIM/安装诊断不再混在一个桶 |
-| — | 新增 `category=platform` | `dsh-kit`/`dsh-catalog`/certification/portal 是基础设施，不是业务插件 |
+| — | 新增 `category=platform` | `perrylink-dsh-kit`/`dsh-catalog`/certification/portal 是基础设施，不是业务插件 |
 
 **一句话**：11 类可以继续讲家族故事；市场筛选请用 12 个 category + archetype + domain。两者不是一套东西，不要互相翻译。
 
@@ -191,7 +191,7 @@ Trust        → provenance / CI / certification / alpha / GA
 | `interface` | 界面与体验 | 怎么改变交互/输出？ | `dsh-composer-history`、`dsh-output-styles`、`dsh-click` |
 | `business-ops` | 业务运营 | 怎么跑财务/法务/ESG/贸易流程？ | 15 个领域包 + 2 suite |
 | `compliance` | 合规与核查 | 怎么按规则核对材料？ | 59 个 checker-first + 6 个 audit |
-| `platform` | 平台与基础设施 | 怎么安装/发现/认证插件？ | `dsh-kit`、`dsh-catalog`、`dsh-plugin-certification`、`dsh-plugin-portal` |
+| `platform` | 平台与基础设施 | 怎么安装/发现/认证插件？ | `perrylink-dsh-kit`、`dsh-catalog`、`dsh-plugin-certification`、`dsh-plugin-portal` |
 
 **为什么不是 18 类**：18 类里「质量/安全/外贸/招投标/工程建设/公文/法律/医疗/治理」是 **domain**，不是 category；它们应作为 `business-ops` 或 `compliance` 下的 domain tag。这样市场只有 12 个一级入口，domain 仍可精确筛选。
 
@@ -367,7 +367,7 @@ Compliance tools 62
 
 ### 5.3 9 个新工具的分发缺口
 
-- 9 个都**不在** `dsh-kit/plugins.txt`（92 specs）；
+- 9 个都**不在** `perrylink-dsh-kit/plugins.txt`（92 specs）；
 - 9 个都**不在** `dsh-catalog`（99 条）；
 - 53 个核心 checker 在两边都有；
 - 这意味着：DSH Desktop Market 和 `install-all` 看不到这 9 个工具，尽管它们已经在 `checkers/` 目录里。
@@ -671,4 +671,4 @@ node -e "const j=require('./04-build/dsh-fin-invoice-core/package.json'); consol
 - [OpenAI Codex plugins 文档入口](https://developers.openai.com/codex/plugins)
 - [DSH 插件市场调查（本工作区）](../../../../../DSH-MARKETPLACES-2026-10-19.md)
 - [dsh-catalog 数据](../../../../../plugins/dsh-catalog/data/packages.json)
-- [dsh-kit 安装清单](../../../../../plugins/dsh-kit/plugins.txt)
+- [perrylink-dsh-kit 安装清单](../../../../../plugins/perrylink-dsh-kit/plugins.txt)

@@ -24,7 +24,7 @@ Plus **`status`** (`active` / `frozen` / `retired`) and **`trust`** (provenance,
 | `mainline` | Runtime, workflow, UX, research, integrations, developer experience (the 2026-09 family). |
 | `compliance` | 53 core China compliance checkers plus 9 newer compliance tools. |
 | `domain-ops` | 15 public/synthetic domain tools plus 2 one-command suites (2026-10-31). |
-| `infrastructure` | `dsh-kit`, `dsh-catalog`, certification, portal, installers. |
+| `infrastructure` | `perrylink-dsh-kit`, `dsh-catalog`, certification, portal, installers. |
 
 **Rule:** a collection is not a marketplace category. Do not create a filter called “compliance checkers & tools”; use `category` + `archetype`.
 
@@ -43,7 +43,7 @@ Plus **`status`** (`active` / `frozen` / `retired`) and **`trust`** (provenance,
 | `interface` | Interface & experience | 界面与体验 | `dsh-composer-history`, `dsh-output-styles`, `dsh-click` |
 | `business-ops` | Business operations | 业务运营 | 15 domain tools + 2 suites |
 | `compliance` | Compliance & verification | 合规与核查 | 59 checker-first tools |
-| `platform` | Platform & infrastructure | 平台与基础设施 | `dsh-kit`, `dsh-catalog`, certification, portal |
+| `platform` | Platform & infrastructure | 平台与基础设施 | `perrylink-dsh-kit`, `dsh-catalog`, certification, portal |
 
 ### 3.1 Why these names
 
@@ -126,7 +126,7 @@ A plugin can have multiple domains. Domain tags do not affect the primary catego
 
 The 3 workbench tools still live in the compliance repository, but their market category should be `data` or `business-ops`, not `compliance`.
 
-The 9 newer tools are **catalog-only**: they are not in `dsh-kit/plugins.txt` (the mainline opt-in roster). They are installed by exact npm name or through the compliance workflow; do not describe them as default/opt-in mainline installs.
+The 9 newer tools are **catalog-only**: they are not in `perrylink-dsh-kit/plugins.txt` (the mainline opt-in roster). They are installed by exact npm name or through the compliance workflow; do not describe them as default/opt-in mainline installs.
 
 ## 8. Suites
 

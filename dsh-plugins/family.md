@@ -3,7 +3,7 @@
 > Site mirror of [PerryLink/PerryLink/FAMILY.md](https://github.com/PerryLink/PerryLink/blob/main/FAMILY.md), synced 2026-11-09. Edit `docs/family.md` and run `node scripts/build-family-page.mjs`; do not hand-edit `docs/family.html`.
 
 > 2026-11-08 逐仓对照 README 重写描述；行数与状态沿用 2026-11-04 的 `dsh-plugins/family.json` 快照
-> （137 行：126 active / 8 frozen / 3 retired），其余行来自 `dsh-kit` 与 PerryLink/Phocinae 仓库。
+> （137 行：126 active / 8 frozen / 3 retired），其余行来自 `perrylink-dsh-kit` 与 PerryLink/Phocinae 仓库。
 > **2026-11-08 改名：** `dsh-translate` 自 0.3.0 起是整页翻译插件；原「厂商参数映射 + 确定性 JSON 修复」改名
 > `dsh-param-repair`（1.0.1），`/translate` 命令、`fix_json` 工具与全部配置键不变。
 > 覆盖：170 个活跃 + 11 个归档的自有 DSH 仓库，全部在下方有链接（137 行安装名册 + 19 个 catalog-only 科研 npm 仓库，见 §10；另有 1 个科研数据仓 dsh-research-bench、catalog-only 的整页翻译插件，以及 roster 之外的 dsh-sherlock）。
@@ -223,7 +223,7 @@ Phocinae（斑海豹）是独立的一条决策线：百 M 级非生成式模型
 
 | 仓库 | 它做什么 · 关键差异 |
 |---|---|
-| [dsh-kit](https://github.com/PerryLink/dsh-kit) | 一条命令装好仍在维护的家族插件，冻结件保持可装；同时是主线名册，装哪些、什么状态以仓里的清单一处为准 |
+| [perrylink-dsh-kit](https://github.com/PerryLink/dsh-kit) | 一条命令装好仍在维护的家族插件，冻结件保持可装；同时是主线名册，装哪些、什么状态以仓里的清单一处为准 |
 | [dsh-catalog](https://github.com/PerryLink/dsh-catalog) | 旧入口：GitHub 现在 301 重定向到 dsh-family-catalog（同一仓、同一份产物），仅保留旧链接可达 |
 | [dsh-family-catalog](https://github.com/PerryLink/dsh-family-catalog) | DSH Desktop Market 的标准目录源：从 npm registry 生成目录清单并逐条按公开 v1 契约校验，每条带中英名称与中文摘要 |
 | [dsh-plugin-portal](https://github.com/PerryLink/dsh-plugin-portal) | 把插件清单渲染成一页分组卡片，显示仓库名、一句话简介、星数与徽章；零依赖静态页、无构建步骤，数据取自 repos.json |
@@ -273,7 +273,7 @@ Phocinae（斑海豹）是独立的一条决策线：百 M 级非生成式模型
 
 ## 10. Research suite (catalog-only, 19)
 
-> 2026-11-08 发布的科研插件套件：已进 DSH Desktop Market catalog 与 `data/discovery.json`，但**未进** `dsh-kit/plugins.txt` 安装名册。它们不计入上文的 137 行；npm 名为 `@perrylink/dsh-claim-check` / `@perrylink/dsh-research-core` 的两个包使用 scope，其余为同名。
+> 2026-11-08 发布的科研插件套件：已进 DSH Desktop Market catalog 与 `data/discovery.json`，但**未进** `perrylink-dsh-kit/plugins.txt` 安装名册。它们不计入上文的 137 行；npm 名为 `@perrylink/dsh-claim-check` / `@perrylink/dsh-research-core` 的两个包使用 scope，其余为同名。
 
 标题的 19 是 npm 包数（18 个插件 + `dsh-research-core`）；加上数据仓 `dsh-research-bench` 共 20 个仓库，bench 不是第 20 个 npm 包。
 
