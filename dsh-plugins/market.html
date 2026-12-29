@@ -5,9 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>DSH 插件市场 — 按任务浏览</title>
 <style>
-:root{--bg:#0d1117;--panel:#161b22;--line:#30363d;--text:#e6edf3;--muted:#8b949e;--accent:#58a6ff}
+:root{color-scheme:dark light;--bg:#0d1117;--panel:#161b22;--line:#30363d;--text:#e6edf3;--muted:#8b949e;--accent:#58a6ff;--tag-bg:#1f2937;--tag-fg:#c9d1d9;--frozen-bg:#3d2b1f;--frozen-fg:#f0b72f;--pack-bg:linear-gradient(135deg,#12261a,#161b22 60%);--pack-border:#2ea043;--pack-meta:#9fd6a8}
+@media (prefers-color-scheme:light){:root:not([data-theme="dark"]){color-scheme:light;--bg:#f6f8fa;--panel:#ffffff;--line:#d0d7de;--text:#1f2328;--muted:#59636e;--accent:#0969da;--tag-bg:#eef2f6;--tag-fg:#32383f;--frozen-bg:#fff8c5;--frozen-fg:#9a6700;--pack-bg:linear-gradient(135deg,#dafbe1,#ffffff 60%);--pack-border:#2da44e;--pack-meta:#1a7f37}}
+:root[data-theme="light"]{color-scheme:light;--bg:#f6f8fa;--panel:#ffffff;--line:#d0d7de;--text:#1f2328;--muted:#59636e;--accent:#0969da;--tag-bg:#eef2f6;--tag-fg:#32383f;--frozen-bg:#fff8c5;--frozen-fg:#9a6700;--pack-bg:linear-gradient(135deg,#dafbe1,#ffffff 60%);--pack-border:#2da44e;--pack-meta:#1a7f37}
+:root[data-theme="dark"]{color-scheme:dark}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 -apple-system,"PingFang SC","Microsoft YaHei",sans-serif}
+.theme-toggle{position:fixed;top:14px;right:16px;z-index:100;border:1px solid var(--line);background:var(--panel);color:var(--text);border-radius:999px;padding:4px 12px;font:inherit;font-size:12px;cursor:pointer}
 header{padding:40px 24px 16px;max-width:1120px;margin:0 auto}
 h1{margin:0 0 8px;font-size:30px}
 .sub{color:var(--muted);margin:0 0 20px}
@@ -25,26 +29,26 @@ h2 small{color:var(--muted);font-weight:400;font-size:13px}
 .card .en{margin:0;color:var(--muted);font-size:12px}
 .card .meta{margin:6px 0;font-size:12px;color:var(--muted)}
 .card .roles{color:var(--accent)}
-.tags span{display:inline-block;background:#1f2937;color:#c9d1d9;border-radius:6px;padding:1px 8px;font-size:12px;margin:2px 4px 0 0}
+.tags span{display:inline-block;background:var(--tag-bg);color:var(--tag-fg);border-radius:6px;padding:1px 8px;font-size:12px;margin:2px 4px 0 0}
 .pill{font-size:11px;border-radius:999px;padding:1px 8px;margin-left:6px;vertical-align:middle}
-.pill.frozen{background:#3d2b1f;color:#f0b72f}
+.pill.frozen{background:var(--frozen-bg);color:var(--frozen-fg)}
 .pill.pack{background:#1a7f37;color:#fff;margin-left:8px}
-.card.pack{border-color:#2ea043;background:linear-gradient(135deg,#12261a,#161b22 60%)}
+.card.pack{border-color:var(--pack-border);background:var(--pack-bg)}
 .card.pack:hover{border-color:#3fb950}
-.card.pack .meta{color:#9fd6a8}
+.card.pack .meta{color:var(--pack-meta)}
 footer{max-width:1120px;margin:0 auto;padding:0 24px 48px;color:var(--muted);font-size:13px}
 </style>
 </head>
 <body>
 <header>
   <h1>DSH 插件市场</h1>
-  <p class="sub">134 个插件 + 5 个场景包，按<strong>你要做的事</strong>分组。搜索支持中文、英文包名与同义词。</p>
+  <p class="sub">319 个插件 + 5 个场景包，按<strong>你要做的事</strong>分组。搜索支持中文、英文包名与同义词。</p>
   <input id="q" type="search" placeholder="试试：发票、对账、报关、合同、考勤…">
 </header>
-<nav><a href="#财务报销">财务报销 9</a><a href="#人力资源">人力资源 4</a><a href="#采购供应链">采购供应链 12</a><a href="#法务合同">法务合同 7</a><a href="#质量生产">质量生产 29</a><a href="#关务物流">关务物流 9</a><a href="#行政办公">行政办公 14</a><a href="#教育培训">教育培训 5</a><a href="#医疗健康">医疗健康 3</a><a href="#零售电商">零售电商 3</a><a href="#开发者工具">开发者工具 39</a></nav>
+<nav><a href="#财务报销">财务报销 20</a><a href="#人力资源">人力资源 4</a><a href="#采购供应链">采购供应链 12</a><a href="#法务合同">法务合同 17</a><a href="#质量生产">质量生产 34</a><a href="#关务物流">关务物流 9</a><a href="#行政办公">行政办公 29</a><a href="#教育培训">教育培训 39</a><a href="#医疗健康">医疗健康 8</a><a href="#零售电商">零售电商 3</a><a href="#开发者工具">开发者工具 144</a></nav>
 <main>
 <section id="财务报销">
-  <h2>财务报销 <small>发票、对账、报销、成本 · 9 + 1 个场景包</small></h2>
+  <h2>财务报销 <small>发票、对账、报销、成本 · 20 + 1 个场景包</small></h2>
   <div class="grid"><a class="card pack" href="packs/finance.html" data-search="财务包：发票到归档 finance pack — invoice to archive 收票 → 查重 → 三单匹配 → 银行对账 → 归档 端到端场景 4 个插件 合成样例可跑 会计 · 应付 · 出纳">
   <h3>财务包：发票到归档<span class="pill pack">场景包</span></h3>
   <p class="en">Finance pack — invoice to archive</p>
@@ -60,19 +64,19 @@ footer{max-width:1120px;margin:0 auto;padding:0 24px 48px;color:var(--muted);fon
 <a class="card" href="packages/dsh-bankrec.html" data-search="银行流水对账 bank statement reconciliation 银行流水 对账 核账 勾稽 camt.053 出纳 会计">
   <h3>银行流水对账</h3>
   <p class="en">Bank statement reconciliation</p>
-  <p class="meta"><code>0.1.0</code> <span class="roles">出纳 · 会计</span></p>
+  <p class="meta"><code>0.2.14</code> <span class="roles">出纳 · 会计</span></p>
   <p class="tags"><span>银行流水</span><span>对账</span><span>核账</span><span>勾稽</span></p>
 </a>
 <a class="card" href="packages/dsh-ap-three-way.html" data-search="发票三单匹配 ap three-way match 三单匹配 发票 采购单 入库单 容差 应付会计 财务共享专员">
   <h3>发票三单匹配</h3>
   <p class="en">AP three-way match</p>
-  <p class="meta"><code>0.1.0</code> <span class="roles">应付会计 · 财务共享专员</span></p>
+  <p class="meta"><code>0.2.15</code> <span class="roles">应付会计 · 财务共享专员</span></p>
   <p class="tags"><span>三单匹配</span><span>发票</span><span>采购单</span><span>入库单</span></p>
 </a>
 <a class="card" href="packages/dsh-travel-recon.html" data-search="差旅票据稽核 travel reconciliation &amp; policy check 差旅报销 票据核对 重复报销 费用政策 行程单 报销专员 会计">
   <h3>差旅票据稽核</h3>
   <p class="en">Travel reconciliation &amp; policy check</p>
-  <p class="meta"><code>0.1.0</code> <span class="roles">报销专员 · 会计</span></p>
+  <p class="meta"><code>0.2.14</code> <span class="roles">报销专员 · 会计</span></p>
   <p class="tags"><span>差旅报销</span><span>票据核对</span><span>重复报销</span><span>费用政策</span></p>
 </a>
 <a class="card" href="family/dsh-excel-reconcile.html" data-search="双表对账查差异 dsh-excel-reconcile 对账 核账 勾对 差异 两表比对 会计 出纳">
@@ -90,20 +94,86 @@ footer{max-width:1120px;margin:0 auto;padding:0 24px 48px;color:var(--muted);fon
 <a class="card" href="packages/dsh-finops-suite.html" data-search="财务运营套件 finance ops suite 财务 报销 银行对账 三单匹配 差旅 财务经理 会计">
   <h3>财务运营套件</h3>
   <p class="en">Finance ops suite</p>
-  <p class="meta"><code>0.1.0-alpha.10</code> <span class="roles">财务经理 · 会计</span></p>
+  <p class="meta"><code>0.2.9</code> <span class="roles">财务经理 · 会计</span></p>
   <p class="tags"><span>财务</span><span>报销</span><span>银行对账</span><span>三单匹配</span></p>
 </a>
 <a class="card" href="packages/dsh-ar-aging.html" data-search="应收账龄 ar aging 应收 账龄 逾期 催收 应收会计 财务经理">
   <h3>应收账龄</h3>
   <p class="en">AR aging</p>
-  <p class="meta"><code>0.1.0</code> <span class="roles">应收会计 · 财务经理</span></p>
+  <p class="meta"><code>0.2.15</code> <span class="roles">应收会计 · 财务经理</span></p>
   <p class="tags"><span>应收</span><span>账龄</span><span>逾期</span><span>催收</span></p>
 </a>
 <a class="card" href="packages/dsh-ar-collection.html" data-search="应收催收 ar collection 催收 账龄 催款函 应收 应收会计 财务经理">
   <h3>应收催收</h3>
   <p class="en">AR collection</p>
-  <p class="meta"><code>0.1.0</code> <span class="roles">应收会计 · 财务经理</span></p>
+  <p class="meta"><code>0.2.15</code> <span class="roles">应收会计 · 财务经理</span></p>
   <p class="tags"><span>催收</span><span>账龄</span><span>催款函</span><span>应收</span></p>
+</a>
+<a class="card" href="family/dsh-audit-workpaper.html" data-search="审计工作底稿 audit workpaper">
+  <h3>审计工作底稿</h3>
+  <p class="en">Audit workpaper</p>
+  <p class="meta"><code>0.1.1</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-bill-audit.html" data-search="bill audit bill audit">
+  <h3>Bill Audit</h3>
+  <p class="en">Bill Audit</p>
+  <p class="meta"><code>0.1.1</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-cost-router.html" data-search="成本路由 cost router">
+  <h3>成本路由</h3>
+  <p class="en">Cost router</p>
+  <p class="meta"><code>0.1.1</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-ecom-recon.html" data-search="ecom recon ecom recon">
+  <h3>Ecom Recon</h3>
+  <p class="en">Ecom Recon</p>
+  <p class="meta"><code>0.1.1</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-expense-pack.html" data-search="expense pack expense pack">
+  <h3>Expense Pack</h3>
+  <p class="en">Expense Pack</p>
+  <p class="meta"><code>0.1.1</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-fin-sources.html" data-search="fin sources fin sources">
+  <h3>Fin Sources</h3>
+  <p class="en">Fin Sources</p>
+  <p class="meta"><code>0.1.6</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-fin-statement.html" data-search="三表勾稽底稿 financial statement tie-out">
+  <h3>三表勾稽底稿</h3>
+  <p class="en">Financial statement tie-out</p>
+  <p class="meta"><code>0.2.7</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-finclose-workbench.html" data-search="finclose workbench finclose workbench">
+  <h3>Finclose Workbench</h3>
+  <p class="en">Finclose Workbench</p>
+  <p class="meta"><code>0.1.6</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-fraud.html" data-search="舞弊扫描 fraud scan">
+  <h3>舞弊扫描</h3>
+  <p class="en">Fraud scan</p>
+  <p class="meta"><code>0.1.1</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-realty-calc.html" data-search="realty calc realty calc">
+  <h3>Realty Calc</h3>
+  <p class="en">Realty Calc</p>
+  <p class="meta"><code>0.1.1</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-tax-reconcile.html" data-search="税务对账 tax reconciliation">
+  <h3>税务对账</h3>
+  <p class="en">Tax reconciliation</p>
+  <p class="meta"><code>0.1.1</code></p>
+  <p class="tags"></p>
 </a></div>
 </section>
 <section id="人力资源">
@@ -129,13 +199,13 @@ footer{max-width:1120px;margin:0 auto;padding:0 24px 48px;color:var(--muted);fon
 <a class="card" href="packages/dsh-labor-contract.html" data-search="劳动合同体检 labor contract check 劳动合同 试用期 条款 用工 hr hrbp">
   <h3>劳动合同体检</h3>
   <p class="en">Labor contract check</p>
-  <p class="meta"><code>0.1.0</code> <span class="roles">HR · HRBP</span></p>
+  <p class="meta"><code>0.2.14</code> <span class="roles">HR · HRBP</span></p>
   <p class="tags"><span>劳动合同</span><span>试用期</span><span>条款</span><span>用工</span></p>
 </a>
 <a class="card" href="packages/dsh-attendance-check.html" data-search="考勤加班核对 attendance and overtime check 考勤 加班 工时 缺卡 hr 薪酬专员">
   <h3>考勤加班核对</h3>
   <p class="en">Attendance and overtime check</p>
-  <p class="meta"><code>0.1.0</code> <span class="roles">HR · 薪酬专员</span></p>
+  <p class="meta"><code>0.2.14</code> <span class="roles">HR · 薪酬专员</span></p>
   <p class="tags"><span>考勤</span><span>加班</span><span>工时</span><span>缺卡</span></p>
 </a></div>
 </section>
@@ -150,7 +220,7 @@ footer{max-width:1120px;margin:0 auto;padding:0 24px 48px;color:var(--muted);fon
 <a class="card" href="packages/dsh-ifc-qto.html" data-search="模型工程量提取 ifc quantity takeoff ifc bim 工程量 算量 清单 造价工程师 施工员">
   <h3>模型工程量提取</h3>
   <p class="en">IFC quantity takeoff</p>
-  <p class="meta"><code>0.1.0</code> <span class="roles">造价工程师 · 施工员</span></p>
+  <p class="meta"><code>0.2.13</code> <span class="roles">造价工程师 · 施工员</span></p>
   <p class="tags"><span>IFC</span><span>BIM</span><span>工程量</span><span>算量</span></p>
 </a>
 <a class="card" href="family/dsh-forecast-penalty.html" data-search="预测考核费用测算 dsh-forecast-penalty 预测准确率 考核费用 供应链 结算 供应链计划员 采购员">
@@ -216,12 +286,12 @@ footer{max-width:1120px;margin:0 auto;padding:0 24px 48px;color:var(--muted);fon
 <a class="card" href="packages/dsh-rfq-compare.html" data-search="询价比价 rfq comparison 询价 比价 报价 采购 采购员 采购经理">
   <h3>询价比价</h3>
   <p class="en">RFQ comparison</p>
-  <p class="meta"><code>0.1.0</code> <span class="roles">采购员 · 采购经理</span></p>
+  <p class="meta"><code>0.2.14</code> <span class="roles">采购员 · 采购经理</span></p>
   <p class="tags"><span>询价</span><span>比价</span><span>报价</span><span>采购</span></p>
 </a></div>
 </section>
 <section id="法务合同">
-  <h2>法务合同 <small>条款、风险、到期 · 7 + 1 个场景包</small></h2>
+  <h2>法务合同 <small>条款、风险、到期 · 17 + 1 个场景包</small></h2>
   <div class="grid"><a class="card pack" href="packs/contract.html" data-search="合同包：收件到续签 contract pack — intake to renewal 收件 → 条款覆盖 → 登记 → 到期 端到端场景 3 个插件 合成样例可跑 法务 · 合同管理 · 采购">
   <h3>合同包：收件到续签<span class="pill pack">场景包</span></h3>
   <p class="en">Contract pack — intake to renewal</p>
@@ -231,13 +301,13 @@ footer{max-width:1120px;margin:0 auto;padding:0 24px 48px;color:var(--muted);fon
 <a class="card" href="packages/dsh-legal-intake.html" data-search="法务需求收件 legal request intake 法务需求 邮件受理 需求登记 线程去重 法务助理 法务专员">
   <h3>法务需求收件</h3>
   <p class="en">Legal request intake</p>
-  <p class="meta"><code>0.1.0</code> <span class="roles">法务助理 · 法务专员</span></p>
+  <p class="meta"><code>0.2.15</code> <span class="roles">法务助理 · 法务专员</span></p>
   <p class="tags"><span>法务需求</span><span>邮件受理</span><span>需求登记</span><span>线程去重</span></p>
 </a>
 <a class="card" href="packages/dsh-legal-clause.html" data-search="合同条款体检 contract clause &amp; playbook review 合同审查 条款比对 缺漏条款 风险条款 审查清单 法务 合同管理员">
   <h3>合同条款体检</h3>
   <p class="en">Contract clause &amp; playbook review</p>
-  <p class="meta"><code>0.1.0</code> <span class="roles">法务 · 合同管理员</span></p>
+  <p class="meta"><code>0.3.0</code> <span class="roles">法务 · 合同管理员</span></p>
   <p class="tags"><span>合同审查</span><span>条款比对</span><span>缺漏条款</span><span>风险条款</span></p>
 </a>
 <a class="card" href="family/dsh-evidence-check.html" data-search="证据清单齐备核验 dsh-evidence-check 证据清单 举证 待证事实 齐备性 律师 法务专员">
@@ -261,18 +331,78 @@ footer{max-width:1120px;margin:0 auto;padding:0 24px 48px;color:var(--muted);fon
 <a class="card" href="packages/dsh-contract-suite.html" data-search="合同法务套件 contract ops suite 合同 法务 条款 审查 合同审查 法务 合同管理员">
   <h3>合同法务套件</h3>
   <p class="en">Contract ops suite</p>
-  <p class="meta"><code>0.1.0-alpha.9</code> <span class="roles">法务 · 合同管理员</span></p>
+  <p class="meta"><code>0.1.15</code> <span class="roles">法务 · 合同管理员</span></p>
   <p class="tags"><span>合同</span><span>法务</span><span>条款</span><span>审查</span></p>
 </a>
 <a class="card" href="packages/dsh-contract-renewal.html" data-search="合同到期续签 contract renewal tracker 合同 到期 续签 提醒 法务 合同管理员">
   <h3>合同到期续签</h3>
   <p class="en">Contract renewal tracker</p>
-  <p class="meta"><code>0.1.0</code> <span class="roles">法务 · 合同管理员</span></p>
+  <p class="meta"><code>0.2.14</code> <span class="roles">法务 · 合同管理员</span></p>
   <p class="tags"><span>合同</span><span>到期</span><span>续签</span><span>提醒</span></p>
+</a>
+<a class="card" href="family/dsh-ad-lint.html" data-search="ad lint ad lint">
+  <h3>AD Lint</h3>
+  <p class="en">AD Lint</p>
+  <p class="meta"><code>0.1.1</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-contract-obligation.html" data-search="合同义务台账 contract obligations">
+  <h3>合同义务台账</h3>
+  <p class="en">Contract obligations</p>
+  <p class="meta"><code>0.1.1</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-esign-track.html" data-search="esign track esign track">
+  <h3>Esign Track</h3>
+  <p class="en">Esign Track</p>
+  <p class="meta"><code>0.1.1</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-ip-portfolio.html" data-search="知识产权组合 ip portfolio">
+  <h3>知识产权组合</h3>
+  <p class="en">IP portfolio</p>
+  <p class="meta"><code>0.1.1</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-legal-hold.html" data-search="法务保留 legal hold">
+  <h3>法务保留</h3>
+  <p class="en">Legal hold</p>
+  <p class="meta"><code>0.1.1</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-litigation-timeline.html" data-search="诉讼时间线 litigation timeline">
+  <h3>诉讼时间线</h3>
+  <p class="en">Litigation timeline</p>
+  <p class="meta"><code>0.1.1</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-patent-fto.html" data-search="专利与 fto 助手 patent &amp; fto assistant">
+  <h3>专利与 FTO 助手</h3>
+  <p class="en">Patent &amp; FTO Assistant</p>
+  <p class="meta"><code>0.1.1</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-pia-review.html" data-search="隐私影响评估 privacy impact assessment">
+  <h3>隐私影响评估</h3>
+  <p class="en">Privacy impact assessment</p>
+  <p class="meta"><code>0.1.1</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-sanctions.html" data-search="制裁清单名称预检 sanctions pre-screen">
+  <h3>制裁清单名称预检</h3>
+  <p class="en">Sanctions Pre-Screen</p>
+  <p class="meta"><code>0.1.5</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-std-diff.html" data-search="标准文本对照 standards diff">
+  <h3>标准文本对照</h3>
+  <p class="en">Standards Diff</p>
+  <p class="meta"><code>0.1.1</code></p>
+  <p class="tags"></p>
 </a></div>
 </section>
 <section id="质量生产">
-  <h2>质量生产 <small>不合格、8D、审核、检验 · 29 + 1 个场景包</small></h2>
+  <h2>质量生产 <small>不合格、8D、审核、检验 · 34 + 1 个场景包</small></h2>
   <div class="grid"><a class="card pack" href="packs/construction.html" data-search="建筑包：模型工程量到进度款 construction pack — model quantities to progress payment 模型工程量 → 进度款审核 → 付款单三单匹配 端到端场景 3 个插件 合成样例可跑 造价 · 监理 · 项目经理">
   <h3>建筑包：模型工程量到进度款<span class="pill pack">场景包</span></h3>
   <p class="en">Construction pack — model quantities to progress payment</p>
@@ -282,13 +412,13 @@ footer{max-width:1120px;margin:0 auto;padding:0 24px 48px;color:var(--muted);fon
 <a class="card" href="packages/dsh-ghg.html" data-search="用电碳排放（范围二） electricity ghg (scope 2) 碳排放 范围二 用电量 排放因子 esg 环保专员 能源管理员">
   <h3>用电碳排放（范围二）</h3>
   <p class="en">Electricity GHG (Scope 2)</p>
-  <p class="meta"><code>0.1.0</code> <span class="roles">环保专员 · 能源管理员</span></p>
+  <p class="meta"><code>0.2.13</code> <span class="roles">环保专员 · 能源管理员</span></p>
   <p class="tags"><span>碳排放</span><span>范围二</span><span>用电量</span><span>排放因子</span></p>
 </a>
 <a class="card" href="packages/dsh-qms-capa.html" data-search="质量问题闭环跟踪 qms ncr, capa &amp; 8d 质量问题 ncr capa 8d 纠正措施 质量工程师 质检员">
   <h3>质量问题闭环跟踪</h3>
   <p class="en">QMS NCR, CAPA &amp; 8D</p>
-  <p class="meta"><code>0.1.0</code> <span class="roles">质量工程师 · 质检员</span></p>
+  <p class="meta"><code>0.2.13</code> <span class="roles">质量工程师 · 质检员</span></p>
   <p class="tags"><span>质量问题</span><span>NCR</span><span>CAPA</span><span>8D</span></p>
 </a>
 <a class="card" href="family/dsh-railway-window.html" data-search="铁路天窗台账复核 dsh-railway-window 铁路施工 天窗 施工计划 营业线 台账 施工员 铁路工程师">
@@ -444,14 +574,44 @@ footer{max-width:1120px;margin:0 auto;padding:0 24px 48px;color:var(--muted);fon
 <a class="card" href="packages/dsh-progress-payment.html" data-search="进度款审核 progress payment audit 进度款 结算 工程量 造价 造价员 监理">
   <h3>进度款审核</h3>
   <p class="en">Progress payment audit</p>
-  <p class="meta"><code>0.1.0</code> <span class="roles">造价员 · 监理</span></p>
+  <p class="meta"><code>0.2.14</code> <span class="roles">造价员 · 监理</span></p>
   <p class="tags"><span>进度款</span><span>结算</span><span>工程量</span><span>造价</span></p>
 </a>
 <a class="card" href="packages/dsh-settlement-docs.html" data-search="竣工结算资料齐套 settlement document completeness 竣工 结算 资料 齐套 造价员 资料员">
   <h3>竣工结算资料齐套</h3>
   <p class="en">Settlement document completeness</p>
-  <p class="meta"><code>0.1.0</code> <span class="roles">造价员 · 资料员</span></p>
+  <p class="meta"><code>0.2.14</code> <span class="roles">造价员 · 资料员</span></p>
   <p class="tags"><span>竣工</span><span>结算</span><span>资料</span><span>齐套</span></p>
+</a>
+<a class="card" href="family/dsh-8d.html" data-search="8d / capa 报告检查 8d / capa report check">
+  <h3>8D / CAPA 报告检查</h3>
+  <p class="en">8D / CAPA report check</p>
+  <p class="meta"><code>0.1.1</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-check-pack.html" data-search="合规核查套件（53 个） check pack">
+  <h3>合规核查套件（53 个）</h3>
+  <p class="en">Check Pack</p>
+  <p class="meta"><code>0.2.27</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-incident.html" data-search="事故登记 incident register">
+  <h3>事故登记</h3>
+  <p class="en">Incident register</p>
+  <p class="meta"><code>0.1.1</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-permit-to-work.html" data-search="作业许可 permit to work">
+  <h3>作业许可</h3>
+  <p class="en">Permit to work</p>
+  <p class="meta"><code>0.1.1</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-predictive-maintenance.html" data-search="预测性维护 predictive maintenance">
+  <h3>预测性维护</h3>
+  <p class="en">Predictive maintenance</p>
+  <p class="meta"><code>0.1.1</code></p>
+  <p class="tags"></p>
 </a></div>
 </section>
 <section id="关务物流">
@@ -459,13 +619,13 @@ footer{max-width:1120px;margin:0 auto;padding:0 24px 48px;color:var(--muted);fon
   <div class="grid"><a class="card" href="packages/dsh-hs-candidate.html" data-search="hs 候选预检 hs candidate precheck hs 编码 商品归类 预归类 申报要素 关税 关务 报关员">
   <h3>HS 候选预检</h3>
   <p class="en">HS candidate precheck</p>
-  <p class="meta"><code>0.1.0</code> <span class="roles">关务 · 报关员</span></p>
+  <p class="meta"><code>0.2.14</code> <span class="roles">关务 · 报关员</span></p>
   <p class="tags"><span>HS 编码</span><span>商品归类</span><span>预归类</span><span>申报要素</span></p>
 </a>
 <a class="card" href="packages/dsh-freight-audit.html" data-search="运费账单审计 freight bill audit 运费 账单审计 费率表 承运商 运费差异 物流专员 应付会计">
   <h3>运费账单审计</h3>
   <p class="en">Freight bill audit</p>
-  <p class="meta"><code>0.1.0</code> <span class="roles">物流专员 · 应付会计</span></p>
+  <p class="meta"><code>0.2.14</code> <span class="roles">物流专员 · 应付会计</span></p>
   <p class="tags"><span>运费</span><span>账单审计</span><span>费率表</span><span>承运商</span></p>
 </a>
 <a class="card" href="family/dsh-customs-doc-check.html" data-search="报关单证比对 dsh-customs-doc-check 报关单 单证一致 申报要素 海关 报关员 关务">
@@ -507,22 +667,22 @@ footer{max-width:1120px;margin:0 auto;padding:0 24px 48px;color:var(--muted);fon
 <a class="card" href="packages/dsh-import-customs-check.html" data-search="进口单证核对 import document check 进口 报关 单证 一致性 关务 单证员">
   <h3>进口单证核对</h3>
   <p class="en">Import document check</p>
-  <p class="meta"><code>0.1.0</code> <span class="roles">关务 · 单证员</span></p>
+  <p class="meta"><code>0.2.15</code> <span class="roles">关务 · 单证员</span></p>
   <p class="tags"><span>进口</span><span>报关</span><span>单证</span><span>一致性</span></p>
 </a></div>
 </section>
 <section id="行政办公">
-  <h2>行政办公 <small>文档、表格、档案、会议 · 14</small></h2>
+  <h2>行政办公 <small>文档、表格、档案、会议 · 29</small></h2>
   <div class="grid"><a class="card" href="packages/dsh-docx-redline.html" data-search="文档正文差异比对 docx inspect &amp; text diff word 文档 文本比对 版本差异 文档校验 行政专员 文员">
   <h3>文档正文差异比对</h3>
   <p class="en">DOCX inspect &amp; text diff</p>
-  <p class="meta"><code>0.1.0</code> <span class="roles">行政专员 · 文员</span></p>
+  <p class="meta"><code>0.2.14</code> <span class="roles">行政专员 · 文员</span></p>
   <p class="tags"><span>Word 文档</span><span>文本比对</span><span>版本差异</span><span>文档校验</span></p>
 </a>
 <a class="card" href="packages/dsh-policy-ledger.html" data-search="安装诊断 install doctor 安装诊断 插件安装 故障排查 安装日志 运维工程师 开发者">
   <h3>安装诊断</h3>
   <p class="en">Install doctor</p>
-  <p class="meta"><code>0.2.0</code> <span class="roles">运维工程师 · 开发者</span></p>
+  <p class="meta"><code>0.3.13</code> <span class="roles">运维工程师 · 开发者</span></p>
   <p class="tags"><span>安装诊断</span><span>插件安装</span><span>故障排查</span><span>安装日志</span></p>
 </a>
 <a class="card" href="family/dsh-policy-brief-draft.html" data-search="政策专报要素审定 dsh-policy-brief-draft 政策专报 观点依据 出处 决策参考 政务人员 研究员">
@@ -564,8 +724,98 @@ footer{max-width:1120px;margin:0 auto;padding:0 24px 48px;color:var(--muted);fon
 <a class="card" href="packages/dsh-pdf-table.html" data-search="pdf 表格提取 pdf table extraction (text layer) pdf 表格 提取 csv 扫描件提示 财务 行政 数据录入">
   <h3>PDF 表格提取</h3>
   <p class="en">PDF table extraction (text layer)</p>
-  <p class="meta"><code>0.1.0</code> <span class="roles">财务 · 行政</span></p>
+  <p class="meta"><code>0.2.15</code> <span class="roles">财务 · 行政</span></p>
   <p class="tags"><span>PDF</span><span>表格</span><span>提取</span><span>CSV</span></p>
+</a>
+<a class="card" href="family/dsh-advisers.html" data-search="advisers advisers">
+  <h3>Advisers</h3>
+  <p class="en">Advisers</p>
+  <p class="meta"><code>0.8.0</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-avbrief.html" data-search="音视频本地转写与时间戳证据 media brief">
+  <h3>音视频本地转写与时间戳证据</h3>
+  <p class="en">Media Brief</p>
+  <p class="meta"><code>0.1.1</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-chartforge.html" data-search="零 chromium 确定性图表引擎 diagram forge">
+  <h3>零 Chromium 确定性图表引擎</h3>
+  <p class="en">Diagram Forge</p>
+  <p class="meta"><code>0.1.3</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-deliverables.html" data-search="deliverables deliverables">
+  <h3>Deliverables</h3>
+  <p class="en">Deliverables</p>
+  <p class="meta"><code>0.1.6</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-doc-anchor.html" data-search="文档证据锚点 doc anchor">
+  <h3>文档证据锚点</h3>
+  <p class="en">Doc Anchor</p>
+  <p class="meta"><code>0.2.31</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-epub-desk.html" data-search="epub desk epub desk">
+  <h3>Epub Desk</h3>
+  <p class="en">Epub Desk</p>
+  <p class="meta"><code>0.1.1</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-famling.html" data-search="famling · 汀岚 / 布偶猫 / 金毛 famling · tinglan / ragdoll / golden retriever">
+  <h3>Famling · 汀岚 / 布偶猫 / 金毛</h3>
+  <p class="en">Famling · Tinglan / Ragdoll / Golden Retriever</p>
+  <p class="meta"><code>0.14.7</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-home-docs.html" data-search="home docs home docs">
+  <h3>Home Docs</h3>
+  <p class="en">Home Docs</p>
+  <p class="meta"><code>0.1.1</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-ingest.html" data-search="文档摄取与 ocr 统一层 document ingest">
+  <h3>文档摄取与 OCR 统一层</h3>
+  <p class="en">Document Ingest</p>
+  <p class="meta"><code>0.1.1</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-locator.html" data-search="locator locator">
+  <h3>Locator</h3>
+  <p class="en">Locator</p>
+  <p class="meta"><code>0.24.11</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-manuscript-check.html" data-search="投稿前稿件检查 manuscript check">
+  <h3>投稿前稿件检查</h3>
+  <p class="en">Manuscript Check</p>
+  <p class="meta"><code>0.1.20</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-officegen.html" data-search="纯 js 办公交付件生成 office author">
+  <h3>纯 JS 办公交付件生成</h3>
+  <p class="en">Office Author</p>
+  <p class="meta"><code>0.1.3</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-phone-inbox.html" data-search="手机收件箱 phone inbox">
+  <h3>手机收件箱</h3>
+  <p class="en">Phone Inbox</p>
+  <p class="meta"><code>0.1.22</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-prd-proto.html" data-search="prd proto prd proto">
+  <h3>Prd Proto</h3>
+  <p class="en">Prd Proto</p>
+  <p class="meta"><code>0.1.1</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-response-letter.html" data-search="审稿回复信 response letter">
+  <h3>审稿回复信</h3>
+  <p class="en">Response Letter</p>
+  <p class="meta"><code>0.1.19</code></p>
+  <p class="tags"></p>
 </a>
 <a class="card" href="family/dsh-fund-research.html" data-search="基金研究报告 dsh-fund-research 基金 研究报告 净值 数据溯源 研究员 投资经理">
   <h3>基金研究报告</h3>
@@ -599,11 +849,11 @@ footer{max-width:1120px;margin:0 auto;padding:0 24px 48px;color:var(--muted);fon
 </a></div>
 </section>
 <section id="教育培训">
-  <h2>教育培训 <small>教案、作业、学情 · 5</small></h2>
+  <h2>教育培训 <small>教案、作业、学情 · 39</small></h2>
   <div class="grid"><a class="card" href="packages/dsh-eval-pack.html" data-search="评测包校验评分 eval pack lint &amp; grader 评测集 评分 结构校验 自动打分 评测工程师 教研员">
   <h3>评测包校验评分</h3>
   <p class="en">Eval pack lint &amp; grader</p>
-  <p class="meta"><code>0.1.0</code> <span class="roles">评测工程师 · 教研员</span></p>
+  <p class="meta"><code>0.2.15</code> <span class="roles">评测工程师 · 教研员</span></p>
   <p class="tags"><span>评测集</span><span>评分</span><span>结构校验</span><span>自动打分</span></p>
 </a>
 <a class="card" href="family/dsh-review-reply-check.html" data-search="审稿回应逐条对照 dsh-review-reply-check 审稿意见 逐条回应 回复覆盖 同行评议 期刊编辑 研究人员">
@@ -629,10 +879,214 @@ footer{max-width:1120px;margin:0 auto;padding:0 24px 48px;color:var(--muted);fon
   <p class="en">dsh-paper-doc-adapter</p>
   <p class="meta"> <span class="roles">教研员 · 教师</span></p>
   <p class="tags"><span>试卷</span><span>题型</span><span>分值</span><span>解析结构</span></p>
+</a>
+<a class="card" href="family/dsh-academic-workbench.html" data-search="academic workbench academic workbench">
+  <h3>Academic Workbench</h3>
+  <p class="en">Academic Workbench</p>
+  <p class="meta"><code>0.1.7</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-biz-intel.html" data-search="biz intel biz intel">
+  <h3>Biz Intel</h3>
+  <p class="en">Biz Intel</p>
+  <p class="meta"><code>0.1.1</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-citation-graph.html" data-search="引用图谱 citation graph">
+  <h3>引用图谱</h3>
+  <p class="en">Citation Graph</p>
+  <p class="meta"><code>0.1.1</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-cite-verify.html" data-search="引用核验 citation verify">
+  <h3>引用核验</h3>
+  <p class="en">Citation Verify</p>
+  <p class="meta"><code>0.2.21</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-claim-verify.html" data-search="断言支撑核对 claim check">
+  <h3>断言支撑核对</h3>
+  <p class="en">Claim Check</p>
+  <p class="meta"><code>0.1.27</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-dmp.html" data-search="数据管理计划 dmp">
+  <h3>数据管理计划</h3>
+  <p class="en">DMP</p>
+  <p class="meta"><code>0.1.19</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-grading.html" data-search="评分量表 rubric grading">
+  <h3>评分量表</h3>
+  <p class="en">Rubric grading</p>
+  <p class="meta"><code>0.1.1</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-grant-check.html" data-search="基金申报核查 grant check">
+  <h3>基金申报核查</h3>
+  <p class="en">Grant check</p>
+  <p class="meta"><code>0.1.1</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-grant-cn.html" data-search="中文基金申请书检查 cn grant check">
+  <h3>中文基金申请书检查</h3>
+  <p class="en">CN Grant Check</p>
+  <p class="meta"><code>0.2.8</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-hybrid-retrieval.html" data-search="混合检索 hybrid retrieval">
+  <h3>混合检索</h3>
+  <p class="en">Hybrid retrieval</p>
+  <p class="meta"><code>0.1.1</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-image-integrity.html" data-search="图像完整性核对 image integrity">
+  <h3>图像完整性核对</h3>
+  <p class="en">Image Integrity</p>
+  <p class="meta"><code>0.1.20</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-intelligence-workbench.html" data-search="intelligence workbench intelligence workbench">
+  <h3>Intelligence Workbench</h3>
+  <p class="en">Intelligence Workbench</p>
+  <p class="meta"><code>0.1.6</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-irb.html" data-search="伦理申请清单 irb checklist">
+  <h3>伦理申请清单</h3>
+  <p class="en">IRB Checklist</p>
+  <p class="meta"><code>0.1.19</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-lab-notebook.html" data-search="实验记录本 lab notebook">
+  <h3>实验记录本</h3>
+  <p class="en">Lab notebook</p>
+  <p class="meta"><code>0.1.1</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-lit-harvest.html" data-search="文献收割 literature harvest">
+  <h3>文献收割</h3>
+  <p class="en">Literature Harvest</p>
+  <p class="meta"><code>0.1.18</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-lit-watch.html" data-search="文献监测 literature watch">
+  <h3>文献监测</h3>
+  <p class="en">Literature Watch</p>
+  <p class="meta"><code>0.1.20</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-meta-analysis.html" data-search="元分析算术 meta-analysis">
+  <h3>元分析算术</h3>
+  <p class="en">Meta-analysis</p>
+  <p class="meta"><code>0.1.23</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-pkm.html" data-search="多笔记库乐观锁差异回写 pkm sync">
+  <h3>多笔记库乐观锁差异回写</h3>
+  <p class="en">PKM Sync</p>
+  <p class="meta"><code>0.1.1</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-plugin-guide.html" data-search="插件开发指南 plugin guide">
+  <h3>插件开发指南</h3>
+  <p class="en">Plugin Guide</p>
+  <p class="meta"><code>0.6.14</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-pod-brief.html" data-search="pod brief pod brief">
+  <h3>Pod Brief</h3>
+  <p class="en">Pod Brief</p>
+  <p class="meta"><code>0.1.1</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-quiz-forge.html" data-search="quiz forge quiz forge">
+  <h3>Quiz Forge</h3>
+  <p class="en">Quiz Forge</p>
+  <p class="meta"><code>0.1.1</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-read-inbox.html" data-search="read inbox read inbox">
+  <h3>Read Inbox</h3>
+  <p class="en">Read Inbox</p>
+  <p class="meta"><code>0.1.1</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-read-vocab.html" data-search="read vocab read vocab">
+  <h3>Read Vocab</h3>
+  <p class="en">Read Vocab</p>
+  <p class="meta"><code>0.1.1</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-repro-audit.html" data-search="复现审计 repro audit">
+  <h3>复现审计</h3>
+  <p class="en">Repro Audit</p>
+  <p class="meta"><code>0.1.22</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-research-core.html" data-search="科研证据协议（rep v1） research core (rep v1)">
+  <h3>科研证据协议（REP v1）</h3>
+  <p class="en">Research Core (REP v1)</p>
+  <p class="meta"><code>0.1.24</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-research-pack.html" data-search="科研套件 research suite">
+  <h3>科研套件</h3>
+  <p class="en">Research Suite</p>
+  <p class="meta"><code>0.1.31</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-research-skills.html" data-search="科研 sop 技能 research skills">
+  <h3>科研 SOP 技能</h3>
+  <p class="en">Research Skills</p>
+  <p class="meta"><code>0.1.17</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-retraction-watch.html" data-search="撤稿与更正监测 retraction watch">
+  <h3>撤稿与更正监测</h3>
+  <p class="en">Retraction Watch</p>
+  <p class="meta"><code>0.1.19</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-source-cnki.html" data-search="中文文献来源 cnki source">
+  <h3>中文文献来源</h3>
+  <p class="en">CNKI Source</p>
+  <p class="meta"><code>0.1.19</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-sr-ledger.html" data-search="系统综述账本 sr ledger">
+  <h3>系统综述账本</h3>
+  <p class="en">SR Ledger</p>
+  <p class="meta"><code>0.2.19</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-statcheck.html" data-search="统计复算 stat check">
+  <h3>统计复算</h3>
+  <p class="en">Stat Check</p>
+  <p class="meta"><code>0.1.19</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-workspace-index.html" data-search="工作区索引 workspace index">
+  <h3>工作区索引</h3>
+  <p class="en">Workspace index</p>
+  <p class="meta"><code>0.1.1</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-yuque-sync.html" data-search="yuque sync yuque sync">
+  <h3>Yuque Sync</h3>
+  <p class="en">Yuque Sync</p>
+  <p class="meta"><code>0.1.1</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-zotero-bridge.html" data-search="zotero 桥 zotero bridge">
+  <h3>Zotero 桥</h3>
+  <p class="en">Zotero Bridge</p>
+  <p class="meta"><code>0.1.19</code></p>
+  <p class="tags"></p>
 </a></div>
 </section>
 <section id="医疗健康">
-  <h2>医疗健康 <small>病历、检验、随访 · 3</small></h2>
+  <h2>医疗健康 <small>病历、检验、随访 · 8</small></h2>
   <div class="grid"><a class="card" href="family/dsh-icd-rule-check.html" data-search="疾病编码规则核对 dsh-icd-rule-check 疾病编码 icd 病案首页 编码合规 诊断编码 病案编码员 医保专员">
   <h3>疾病编码规则核对</h3>
   <p class="en">dsh-icd-rule-check</p>
@@ -650,6 +1104,36 @@ footer{max-width:1120px;margin:0 auto;padding:0 24px 48px;color:var(--muted);fon
   <p class="en">dsh-nurse-record-check</p>
   <p class="meta"> <span class="roles">护士 · 护理管理者</span></p>
   <p class="tags"><span>护理记录</span><span>护理文书</span><span>查对</span><span>病区</span></p>
+</a>
+<a class="card" href="family/dsh-claim-review.html" data-search="理赔核查 claim review">
+  <h3>理赔核查</h3>
+  <p class="en">Claim review</p>
+  <p class="meta"><code>0.1.1</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-clinical-pathway.html" data-search="临床路径 clinical pathway">
+  <h3>临床路径</h3>
+  <p class="en">Clinical pathway</p>
+  <p class="meta"><code>0.1.1</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-clinical-trial.html" data-search="临床试验文档预检 clinical trial pre-check">
+  <h3>临床试验文档预检</h3>
+  <p class="en">Clinical trial pre-check</p>
+  <p class="meta"><code>0.1.1</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-health-vault.html" data-search="health vault health vault">
+  <h3>Health Vault</h3>
+  <p class="en">Health Vault</p>
+  <p class="meta"><code>0.1.1</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-insurance-claim.html" data-search="insurance claim insurance claim">
+  <h3>Insurance Claim</h3>
+  <p class="en">Insurance Claim</p>
+  <p class="meta"><code>0.1.5</code></p>
+  <p class="tags"></p>
 </a></div>
 </section>
 <section id="零售电商">
@@ -657,7 +1141,7 @@ footer{max-width:1120px;margin:0 auto;padding:0 24px 48px;color:var(--muted);fon
   <div class="grid"><a class="card" href="packages/dsh-pim-lint.html" data-search="商品目录查错 pim catalog lint 商品主数据 sku gtin 目录校验 重复商品 电商运营 商品管理员">
   <h3>商品目录查错</h3>
   <p class="en">PIM catalog lint</p>
-  <p class="meta"><code>0.1.0</code> <span class="roles">电商运营 · 商品管理员</span></p>
+  <p class="meta"><code>0.2.15</code> <span class="roles">电商运营 · 商品管理员</span></p>
   <p class="tags"><span>商品主数据</span><span>SKU</span><span>GTIN</span><span>目录校验</span></p>
 </a>
 <a class="card" href="family/dsh-ota-review-check.html" data-search="点评回复时效检查 dsh-ota-review-check 在线点评 差评回复 回复时限 整改闭环 客服 客服主管 店长">
@@ -669,17 +1153,647 @@ footer{max-width:1120px;margin:0 auto;padding:0 24px 48px;color:var(--muted);fon
 <a class="card" href="packages/dsh-store-replenish.html" data-search="门店补货建议 store replenishment 补货 库存 缺货 滞销 店长 运营">
   <h3>门店补货建议</h3>
   <p class="en">Store replenishment</p>
-  <p class="meta"><code>0.1.0</code> <span class="roles">店长 · 运营</span></p>
+  <p class="meta"><code>0.2.14</code> <span class="roles">店长 · 运营</span></p>
   <p class="tags"><span>补货</span><span>库存</span><span>缺货</span><span>滞销</span></p>
 </a></div>
 </section>
 <section id="开发者工具">
-  <h2>开发者工具 <small>运行时、安装、诊断 · 39</small></h2>
+  <h2>开发者工具 <small>运行时、安装、诊断 · 144</small></h2>
   <div class="grid"><a class="card" href="packages/dsh-provider-params.html" data-search="厂商参数转换与 json 修复 provider parameter mapping and json repair 参数映射 厂商差异 temperature json 修复 截断闭合 开发者 模型接入工程师">
   <h3>厂商参数转换与 JSON 修复</h3>
   <p class="en">Provider parameter mapping and JSON repair</p>
-  <p class="meta"><code>0.1.0</code> <span class="roles">开发者 · 模型接入工程师</span></p>
+  <p class="meta"><code>0.2.14</code> <span class="roles">开发者 · 模型接入工程师</span></p>
   <p class="tags"><span>参数映射</span><span>厂商差异</span><span>temperature</span><span>JSON 修复</span></p>
+</a>
+<a class="card" href="family/dsh-agent-passport.html" data-search="智能体身份 agent identity">
+  <h3>智能体身份</h3>
+  <p class="en">Agent identity</p>
+  <p class="meta"><code>0.1.1</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-mcp-gateway.html" data-search="mcp 网关 mcp gateway">
+  <h3>MCP 网关</h3>
+  <p class="en">MCP gateway</p>
+  <p class="meta"><code>0.1.1</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-ab-stat.html" data-search="ab stat ab stat">
+  <h3>AB Stat</h3>
+  <p class="en">AB Stat</p>
+  <p class="meta"><code>0.1.1</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-act.html" data-search="act act">
+  <h3>Act</h3>
+  <p class="en">Act</p>
+  <p class="meta"><code>0.7.0</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-action-ledger.html" data-search="action ledger action ledger">
+  <h3>Action Ledger</h3>
+  <p class="en">Action Ledger</p>
+  <p class="meta"><code>0.1.0</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-allow.html" data-search="allow allow">
+  <h3>Allow</h3>
+  <p class="en">Allow</p>
+  <p class="meta"><code>0.4.0</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-api-lab.html" data-search="openapi / graphql 懒索引实验室 api lab">
+  <h3>OpenAPI / GraphQL 懒索引实验室</h3>
+  <p class="en">API Lab</p>
+  <p class="meta"><code>0.1.1</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-approval-rules.html" data-search="审批规则 approval rules">
+  <h3>审批规则</h3>
+  <p class="en">Approval rules</p>
+  <p class="meta"><code>0.1.1</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-artifact-bus.html" data-search="artifact bus artifact bus">
+  <h3>Artifact Bus</h3>
+  <p class="en">Artifact Bus</p>
+  <p class="meta"><code>0.1.1</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-audit-log.html" data-search="审计日志 audit log">
+  <h3>审计日志</h3>
+  <p class="en">Audit log</p>
+  <p class="meta"><code>0.3.7</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-audit-stream.html" data-search="审计流水 audit stream">
+  <h3>审计流水</h3>
+  <p class="en">Audit stream</p>
+  <p class="meta"><code>0.1.1</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-batch-triage.html" data-search="batch triage batch triage">
+  <h3>Batch Triage</h3>
+  <p class="en">Batch Triage</p>
+  <p class="meta"><code>0.1.6</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-bi-canvas.html" data-search="bi canvas bi canvas">
+  <h3>BI Canvas</h3>
+  <p class="en">BI Canvas</p>
+  <p class="meta"><code>0.1.1</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-browserbox.html" data-search="受控浏览器自动化门禁 browser gate">
+  <h3>受控浏览器自动化门禁</h3>
+  <p class="en">Browser Gate</p>
+  <p class="meta"><code>0.1.1</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-buzz.html" data-search="buzz buzz">
+  <h3>Buzz</h3>
+  <p class="en">Buzz</p>
+  <p class="meta"><code>0.1.0</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-cal.html" data-search="caldav/ics 日历桥与防误删 calendar bridge">
+  <h3>CalDAV/ICS 日历桥与防误删</h3>
+  <p class="en">Calendar Bridge</p>
+  <p class="meta"><code>0.1.1</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-canary.html" data-search="canary canary">
+  <h3>Canary</h3>
+  <p class="en">Canary</p>
+  <p class="meta"><code>0.4.0</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-certify.html" data-search="插件认证 plugin certification">
+  <h3>插件认证</h3>
+  <p class="en">Plugin certification</p>
+  <p class="meta"><code>0.1.1</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-check-engine.html" data-search="核查引擎 check engine">
+  <h3>核查引擎</h3>
+  <p class="en">Check engine</p>
+  <p class="meta"><code>0.1.1</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-compliance-evidence.html" data-search="合规证据 compliance evidence">
+  <h3>合规证据</h3>
+  <p class="en">Compliance evidence</p>
+  <p class="meta"><code>0.1.1</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-context-atlas.html" data-search="上下文图谱 context atlas">
+  <h3>上下文图谱</h3>
+  <p class="en">Context atlas</p>
+  <p class="meta"><code>0.1.1</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-context-verdict.html" data-search="context verdict context verdict">
+  <h3>Context Verdict</h3>
+  <p class="en">Context Verdict</p>
+  <p class="meta"><code>0.1.5</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-cronkit.html" data-search="本地事件触发器与预算熔断 cron &amp; event triggers">
+  <h3>本地事件触发器与预算熔断</h3>
+  <p class="en">Cron &amp; Event Triggers</p>
+  <p class="meta"><code>0.1.3</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-cua-industry-sop.html" data-search="行业 cua 只读 sop cua industry sop">
+  <h3>行业 CUA 只读 SOP</h3>
+  <p class="en">CUA industry SOP</p>
+  <p class="meta"><code>0.2.9</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-cut-edl.html" data-search="cut edl cut edl">
+  <h3>Cut EDL</h3>
+  <p class="en">Cut EDL</p>
+  <p class="meta"><code>0.1.1</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-cv-screen.html" data-search="cv screen cv screen">
+  <h3>CV Screen</h3>
+  <p class="en">CV Screen</p>
+  <p class="meta"><code>0.1.1</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-data-contract.html" data-search="数据契约 data contract">
+  <h3>数据契约</h3>
+  <p class="en">Data Contract</p>
+  <p class="meta"><code>0.1.1</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-data-guard.html" data-search="敏感数据防护 sensitive data guard">
+  <h3>敏感数据防护</h3>
+  <p class="en">Sensitive data guard</p>
+  <p class="meta"><code>0.1.1</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-data-repro.html" data-search="数据可复现 data reproducibility">
+  <h3>数据可复现</h3>
+  <p class="en">Data reproducibility</p>
+  <p class="meta"><code>0.1.1</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-dataset-card.html" data-search="数据集 datasheet dataset card">
+  <h3>数据集 Datasheet</h3>
+  <p class="en">Dataset Card</p>
+  <p class="meta"><code>0.2.2</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-decision-record.html" data-search="decision record decision record">
+  <h3>Decision Record</h3>
+  <p class="en">Decision Record</p>
+  <p class="meta"><code>0.1.13</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-desk-migrate.html" data-search="desk migrate desk migrate">
+  <h3>Desk Migrate</h3>
+  <p class="en">Desk Migrate</p>
+  <p class="meta"><code>0.1.1</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-egress.html" data-search="出站策略 egress policy">
+  <h3>出站策略</h3>
+  <p class="en">Egress policy</p>
+  <p class="meta"><code>0.1.1</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-entity.html" data-search="实体归并 entity resolution">
+  <h3>实体归并</h3>
+  <p class="en">Entity Resolution</p>
+  <p class="meta"><code>0.1.1</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-etl.html" data-search="etl 流水线 etl pipelines">
+  <h3>ETL 流水线</h3>
+  <p class="en">ETL Pipelines</p>
+  <p class="meta"><code>0.1.1</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-preclaim.html" data-search="preclaim preclaim">
+  <h3>Preclaim</h3>
+  <p class="en">Preclaim</p>
+  <p class="meta"><code>0.1.8</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-forge-azure.html" data-search="azure devops 变更请求 azure devops change requests">
+  <h3>Azure DevOps 变更请求</h3>
+  <p class="en">Azure DevOps change requests</p>
+  <p class="meta"><code>0.1.7</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-forge-bitbucket.html" data-search="bitbucket cloud 变更请求 bitbucket cloud change requests">
+  <h3>Bitbucket Cloud 变更请求</h3>
+  <p class="en">Bitbucket Cloud change requests</p>
+  <p class="meta"><code>0.1.7</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-forge-gitee.html" data-search="gitee 变更请求 gitee change requests">
+  <h3>Gitee 变更请求</h3>
+  <p class="en">Gitee change requests</p>
+  <p class="meta"><code>0.1.6</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-forget.html" data-search="保留与遗忘策略 forget policy">
+  <h3>保留与遗忘策略</h3>
+  <p class="en">Forget policy</p>
+  <p class="meta"><code>0.1.1</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-forge-git.html" data-search="gitlab / gitee 统一代码托管桥 gitlab &amp; gitee bot">
+  <h3>GitLab / Gitee 统一代码托管桥</h3>
+  <p class="en">GitLab &amp; Gitee Bot</p>
+  <p class="meta"><code>0.1.3</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-help.html" data-search="help help">
+  <h3>Help</h3>
+  <p class="en">Help</p>
+  <p class="meta"><code>0.1.0</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-hitl-form.html" data-search="hitl form hitl form">
+  <h3>Hitl Form</h3>
+  <p class="en">Hitl Form</p>
+  <p class="meta"><code>0.1.1</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-iac.html" data-search="iac iac">
+  <h3>IAC</h3>
+  <p class="en">IAC</p>
+  <p class="meta"><code>0.1.1</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-injection-lab.html" data-search="提示注入测试台 prompt-injection lab">
+  <h3>提示注入测试台</h3>
+  <p class="en">Prompt-injection lab</p>
+  <p class="meta"><code>0.1.1</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-install-audit.html" data-search="install audit install audit">
+  <h3>Install Audit</h3>
+  <p class="en">Install Audit</p>
+  <p class="meta"><code>0.1.13</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-install-ledger.html" data-search="install ledger install ledger">
+  <h3>Install Ledger</h3>
+  <p class="en">Install Ledger</p>
+  <p class="meta"><code>0.1.13</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-issues.html" data-search="多研发工单系统统一桥 issue bridge">
+  <h3>多研发工单系统统一桥</h3>
+  <p class="en">Issue Bridge</p>
+  <p class="meta"><code>0.1.1</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-keyseam.html" data-search="凭证零明文注入底座 secret seam">
+  <h3>凭证零明文注入底座</h3>
+  <p class="en">Secret Seam</p>
+  <p class="meta"><code>0.1.1</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-mailgate.html" data-search="多协议邮件桥与证据归档 mail bridge">
+  <h3>多协议邮件桥与证据归档</h3>
+  <p class="en">Mail Bridge</p>
+  <p class="meta"><code>0.1.1</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-mcp-broker.html" data-search="mcp 租约台账 mcp lease broker">
+  <h3>MCP 租约台账</h3>
+  <p class="en">MCP lease broker</p>
+  <p class="meta"><code>0.1.1</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-mcp-extras.html" data-search="mcp 提示模板与资源订阅 mcp prompts and resource subscriptions">
+  <h3>MCP 提示模板与资源订阅</h3>
+  <p class="en">MCP prompts and resource subscriptions</p>
+  <p class="meta"><code>0.1.6</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-mcp-tool-policy.html" data-search="mcp 工具策略 mcp tool policy">
+  <h3>MCP 工具策略</h3>
+  <p class="en">MCP tool policy</p>
+  <p class="meta"><code>0.1.1</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-mes-connector.html" data-search="mes 映射连接器 mes connector">
+  <h3>MES 映射连接器</h3>
+  <p class="en">MES connector</p>
+  <p class="meta"><code>0.1.1</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-llm-jury.html" data-search="多模型投票 multi-model vote">
+  <h3>多模型投票</h3>
+  <p class="en">Multi-model vote</p>
+  <p class="meta"><code>0.1.1</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-nest.html" data-search="nest nest">
+  <h3>Nest</h3>
+  <p class="en">Nest</p>
+  <p class="meta"><code>0.1.0</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-notebook-capture.html" data-search="notebook 复现采集 notebook capture">
+  <h3>Notebook 复现采集</h3>
+  <p class="en">Notebook Capture</p>
+  <p class="meta"><code>0.1.20</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-ops-pilot.html" data-search="容器 / k8s / ssh 受控运维诊断 ops pilot">
+  <h3>容器 / K8s / SSH 受控运维诊断</h3>
+  <p class="en">Ops Pilot</p>
+  <p class="meta"><code>0.1.1</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-os-catalog.html" data-search="os catalog os catalog">
+  <h3>OS Catalog</h3>
+  <p class="en">OS Catalog</p>
+  <p class="meta"><code>0.2.7</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-os-eval.html" data-search="os eval os eval">
+  <h3>OS Eval</h3>
+  <p class="en">OS Eval</p>
+  <p class="meta"><code>0.2.7</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-os-kernel.html" data-search="os kernel os kernel">
+  <h3>OS Kernel</h3>
+  <p class="en">OS Kernel</p>
+  <p class="meta"><code>0.6.0</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-os-kit.html" data-search="os kit os kit">
+  <h3>OS Kit</h3>
+  <p class="en">OS Kit</p>
+  <p class="meta"><code>0.10.0</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-os-lease.html" data-search="os lease os lease">
+  <h3>OS Lease</h3>
+  <p class="en">OS Lease</p>
+  <p class="meta"><code>0.2.7</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-os-quota.html" data-search="os quota os quota">
+  <h3>OS Quota</h3>
+  <p class="en">OS Quota</p>
+  <p class="meta"><code>0.2.7</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-os-registry.html" data-search="os registry os registry">
+  <h3>OS Registry</h3>
+  <p class="en">OS Registry</p>
+  <p class="meta"><code>0.2.7</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-os-shell.html" data-search="os shell os shell">
+  <h3>OS Shell</h3>
+  <p class="en">OS Shell</p>
+  <p class="meta"><code>0.4.0</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-os-trace.html" data-search="os trace os trace">
+  <h3>OS Trace</h3>
+  <p class="en">OS Trace</p>
+  <p class="meta"><code>0.2.7</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-pan-bridge.html" data-search="pan bridge pan bridge">
+  <h3>Pan Bridge</h3>
+  <p class="en">Pan Bridge</p>
+  <p class="meta"><code>0.1.1</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-permission-migrate.html" data-search="权限规则迁移 permission migration">
+  <h3>权限规则迁移</h3>
+  <p class="en">Permission migration</p>
+  <p class="meta"><code>0.1.1</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-phocinae.html" data-search="phocinae 决策层 phocinae">
+  <h3>Phocinae 决策层</h3>
+  <p class="en">Phocinae</p>
+  <p class="meta"><code>0.2.23</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-plugin-sbom.html" data-search="插件 sbom plugin sbom">
+  <h3>插件 SBOM</h3>
+  <p class="en">Plugin SBOM</p>
+  <p class="meta"><code>0.1.1</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-policylens.html" data-search="policylens policylens">
+  <h3>Policylens</h3>
+  <p class="en">Policylens</p>
+  <p class="meta"><code>0.1.1</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-price.html" data-search="price price">
+  <h3>Price</h3>
+  <p class="en">Price</p>
+  <p class="meta"><code>0.1.0</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-profile-migrate.html" data-search="配置迁移 profile migration">
+  <h3>配置迁移</h3>
+  <p class="en">Profile migration</p>
+  <p class="meta"><code>0.1.1</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-race.html" data-search="多模型竞速 multi-model race">
+  <h3>多模型竞速</h3>
+  <p class="en">Multi-model race</p>
+  <p class="meta"><code>0.1.1</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-record.html" data-search="record record">
+  <h3>Record</h3>
+  <p class="en">Record</p>
+  <p class="meta"><code>0.3.0</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-review-inbox.html" data-search="人工例外队列 review inbox">
+  <h3>人工例外队列</h3>
+  <p class="en">Review inbox</p>
+  <p class="meta"><code>0.2.5</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-review-lenses.html" data-search="代码审查透镜 review lenses">
+  <h3>代码审查透镜</h3>
+  <p class="en">Review Lenses</p>
+  <p class="meta"><code>0.2.3</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-review-miner.html" data-search="review miner review miner">
+  <h3>Review Miner</h3>
+  <p class="en">Review Miner</p>
+  <p class="meta"><code>0.1.1</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-ring.html" data-search="ring ring">
+  <h3>Ring</h3>
+  <p class="en">Ring</p>
+  <p class="meta"><code>0.4.0</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-run-alert.html" data-search="运行告警 run alerts">
+  <h3>运行告警</h3>
+  <p class="en">Run alerts</p>
+  <p class="meta"><code>0.1.1</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-run-diff.html" data-search="运行差异 run diff">
+  <h3>运行差异</h3>
+  <p class="en">Run diff</p>
+  <p class="meta"><code>0.1.1</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-run-replay.html" data-search="运行回放 run replay">
+  <h3>运行回放</h3>
+  <p class="en">Run replay</p>
+  <p class="meta"><code>0.1.1</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-run-trace.html" data-search="运行轨迹 run trace">
+  <h3>运行轨迹</h3>
+  <p class="en">Run trace</p>
+  <p class="meta"><code>0.1.1</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-runtime-env.html" data-search="runtime env runtime env">
+  <h3>Runtime Env</h3>
+  <p class="en">Runtime Env</p>
+  <p class="meta"><code>0.1.2</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-sandbox-attest.html" data-search="沙箱证明 sandbox attestation">
+  <h3>沙箱证明</h3>
+  <p class="en">Sandbox attestation</p>
+  <p class="meta"><code>0.1.1</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-sbom.html" data-search="sbom sbom">
+  <h3>SBOM</h3>
+  <p class="en">SBOM</p>
+  <p class="meta"><code>0.1.1</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-scene.html" data-search="scene scene">
+  <h3>Scene</h3>
+  <p class="en">Scene</p>
+  <p class="meta"><code>0.1.0</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-scheduler-plus.html" data-search="增强调度 scheduler plus">
+  <h3>增强调度</h3>
+  <p class="en">Scheduler plus</p>
+  <p class="meta"><code>0.1.1</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-seek.html" data-search="seek seek">
+  <h3>Seek</h3>
+  <p class="en">Seek</p>
+  <p class="meta"><code>0.5.0</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-sherlock.html" data-search="时序证据工作台 temporal evidence workbench">
+  <h3>时序证据工作台</h3>
+  <p class="en">Temporal evidence workbench</p>
+  <p class="meta"><code>0.5.15</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-sku-prep.html" data-search="sku prep sku prep">
+  <h3>SKU Prep</h3>
+  <p class="en">SKU Prep</p>
+  <p class="meta"><code>0.1.2</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-snip.html" data-search="snip snip">
+  <h3>Snip</h3>
+  <p class="en">Snip</p>
+  <p class="meta"><code>0.4.0</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-solo-crm.html" data-search="solo crm solo crm">
+  <h3>Solo CRM</h3>
+  <p class="en">Solo CRM</p>
+  <p class="meta"><code>0.1.1</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-sqlbox.html" data-search="只读多库 sql 工作台 sql workbench">
+  <h3>只读多库 SQL 工作台</h3>
+  <p class="en">SQL Workbench</p>
+  <p class="meta"><code>0.1.3</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-stage.html" data-search="stage stage">
+  <h3>Stage</h3>
+  <p class="en">Stage</p>
+  <p class="meta"><code>0.2.0</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-task-handoff.html" data-search="任务交接 task handoff">
+  <h3>任务交接</h3>
+  <p class="en">Task handoff</p>
+  <p class="meta"><code>0.1.1</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-tenant.html" data-search="租户注册表 tenant registry">
+  <h3>租户注册表</h3>
+  <p class="en">Tenant registry</p>
+  <p class="meta"><code>0.1.1</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-timecapsule.html" data-search="timecapsule timecapsule">
+  <h3>Timecapsule</h3>
+  <p class="en">Timecapsule</p>
+  <p class="meta"><code>0.2.0</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-translate.html" data-search="翻译与 json 修复 translate">
+  <h3>翻译与 JSON 修复</h3>
+  <p class="en">Translate</p>
+  <p class="meta"><code>0.4.2</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-trigger.html" data-search="trigger trigger">
+  <h3>Trigger</h3>
+  <p class="en">Trigger</p>
+  <p class="meta"><code>0.4.0</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-trip-kit.html" data-search="trip kit trip kit">
+  <h3>Trip Kit</h3>
+  <p class="en">Trip Kit</p>
+  <p class="meta"><code>0.1.1</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-vuln-scan.html" data-search="依赖漏洞扫描 vulnerability scanner">
+  <h3>依赖漏洞扫描</h3>
+  <p class="en">Vulnerability scanner</p>
+  <p class="meta"><code>0.1.1</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/dsh-workflow-pack.html" data-search="工作流模板包 workflow pack">
+  <h3>工作流模板包</h3>
+  <p class="en">Workflow pack</p>
+  <p class="meta"><code>0.1.1</code></p>
+  <p class="tags"></p>
+</a>
+<a class="card" href="family/jevcore-dsh.html" data-search="jevcore dsh jevcore dsh">
+  <h3>Jevcore Dsh</h3>
+  <p class="en">Jevcore Dsh</p>
+  <p class="meta"><code>0.4.4</code></p>
+  <p class="tags"></p>
 </a>
 <a class="card" href="family/dsh-auto-review.html" data-search="敏感操作复核 dsh-auto-review 审批 复核 放行 风险 研发工程师 运维工程师">
   <h3>敏感操作复核</h3>
@@ -855,11 +1969,11 @@ footer{max-width:1120px;margin:0 auto;padding:0 24px 48px;color:var(--muted);fon
   <p class="meta"> <span class="roles">研发工程师 · 测试工程师</span></p>
   <p class="tags"><span>试装</span><span>沙箱</span><span>冒烟测试</span><span>清理</span></p>
 </a>
-<a class="card" href="family/dsh-translate.html" data-search="文本翻译校对 dsh-translate 翻译 文件翻译 质量检查 多语言 json修复 研发工程师">
-  <h3>文本翻译校对</h3>
-  <p class="en">dsh-translate</p>
-  <p class="meta"> <span class="roles">研发工程师</span></p>
-  <p class="tags"><span>翻译</span><span>文件翻译</span><span>质量检查</span><span>多语言</span></p>
+<a class="card" href="family/dsh-param-repair.html" data-search="厂商参数映射与报文修复 dsh-param-repair 厂商参数 参数映射 json修复 工具输出 确定性 研发工程师 插件作者">
+  <h3>厂商参数映射与报文修复</h3>
+  <p class="en">dsh-param-repair</p>
+  <p class="meta"> <span class="roles">研发工程师 · 插件作者</span></p>
+  <p class="tags"><span>厂商参数</span><span>参数映射</span><span>JSON修复</span><span>工具输出</span></p>
 </a>
 <a class="card" href="family/dsh-github-bot.html" data-search="代码评审对接 dsh-github-bot 代码评审 pr ci 问题单 研发工程师 项目经理">
   <h3>代码评审对接</h3>
@@ -933,5 +2047,6 @@ q.addEventListener('input', () => {
   document.getElementById('empty').hidden = visible > 0
 })
 </script>
+<script src="assets/theme.js"></script>
 </body>
 </html>

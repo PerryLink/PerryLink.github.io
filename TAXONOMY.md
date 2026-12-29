@@ -1,6 +1,6 @@
 # DSH Plugin Taxonomy v1 — draft
 
-**Status:** v1 draft, implemented 2026-11-01 in the docs view and catalog metadata. The live catalog has 126 npm records; this taxonomy has 125 family rows.  
+**Status:** v1 draft; the taxonomy seed now has **276 items** (91 original + 185 public packages added 2026-12-29), and `family.json` projects **322 rows** after mainline, infrastructure and retired edge rows. The live public catalogue is **316 packages**.  
 **Companion analysis:** [DSH-PLUGIN-PORTFOLIO-ANALYSIS-2026-11-01.md](docs/analysis/DSH-PLUGIN-PORTFOLIO-ANALYSIS-2026-11-01.md)  
 **Machine-readable seed:** [taxonomy.v1.json](taxonomy.v1.json) · **Validator:** `node scripts/check-taxonomy.mjs` · **Roster scopes:** [ROSTER.md](ROSTER.md) · **Execution record:** [EXECUTION-2026-11-01.md](docs/analysis/EXECUTION-2026-11-01.md)
 
@@ -23,10 +23,13 @@ Plus **`status`** (`active` / `frozen` / `retired`) and **`trust`** (provenance,
 |---|---|
 | `mainline` | Runtime, workflow, UX, research, integrations, developer experience (the 2026-09 family). |
 | `compliance` | 53 core China compliance checkers plus 9 newer compliance tools. |
-| `domain-ops` | 15 public/synthetic domain tools plus 2 one-command suites (2026-10-31). |
+| `domain-ops` | 27 public/synthetic domain packages plus 2 one-command suites (`packages.json`). |
 | `infrastructure` | `perrylink-dsh-kit`, `dsh-catalog`, certification, portal, installers. |
+| `submitted` | 185 public packages from `official-market-submission/submissions.json` (2026-12-29), with categories/archetypes mapped from the public catalogue; outside the curated mainline/compliance/domain-ops seed. |
 
 **Rule:** a collection is not a marketplace category. Do not create a filter called “compliance checkers & tools”; use `category` + `archetype`.
+
+> **2026-12-29 submitted overlay.** The 185 public packages are in `collection=submitted` with `installScope=public-catalog`. Compliance-category tools from that overlay are filed under `business-ops`, `developer-tools` or `security` so the curated 62-row compliance collection keeps its meaning.
 
 ## 3. Categories (12)
 
@@ -148,6 +151,7 @@ The 9 newer tools are **catalog-only**: they are not in `perrylink-dsh-kit/plugi
 ## 10. Rollout
 
 - **Phase 0:** fix suite member versions, `packages.json` release URLs, npm-relative fixture links, profile count sentence.
+- **2026-12-29:** 185 public packages added to the taxonomy seed (`collection=submitted`, `installScope=public-catalog`); `family.json` is 322 rows and covers all 316 public packages.
 - **Phase 1:** publish this taxonomy and a `family.json` covering 62 + 17; generate views.
 - **Phase 2:** add screenshots/GIF and troubleshooting for active domain packages; add related-checker links.
 - **Phase 3:** backfill legacy mainline `PRIVACY`/icon/five-language debt only when touched. The measured backlog is in [LEGACY-DEBT.md](LEGACY-DEBT.md).
