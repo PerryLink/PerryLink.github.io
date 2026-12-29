@@ -677,35 +677,6 @@
       ]
     },
     {
-      "name": "dsh-kit",
-      "title": {
-        "en": "dsh-kit",
-        "zh": "一键安装合集"
-      },
-      "author": "PerryLink",
-      "homepage": "https://github.com/PerryLink/dsh-kit",
-      "repository": {
-        "url": "https://github.com/PerryLink/dsh-kit"
-      },
-      "metadata": {
-        "category": "developer",
-        "labels": [
-          "opt-in",
-          "active"
-        ]
-      },
-      "versions": [
-        {
-          "version": "0.2.1",
-          "publishTimestamp": 1786854527,
-          "source": {
-            "type": "npm",
-            "registry": "https://registry.npmjs.org"
-          }
-        }
-      ]
-    },
-    {
       "name": "dsh-laya",
       "title": {
         "en": "dsh-laya",

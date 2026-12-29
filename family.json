@@ -5094,7 +5094,7 @@
       ],
       "status": "active",
       "release": "stable",
-      "npm": "dsh-kit",
+      "npm": "perrylink-dsh-kit",
       "repo": "PerryLink/dsh-kit",
       "source": "documented edge set",
       "installScope": "infrastructure",
